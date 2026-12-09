@@ -1,0 +1,246 @@
+{
+  "fuente": "SINTRAFOR via Cloudflare Worker",
+  "inicio_consulta_utc": "2026-12-09T14:27:47.676495+00:00",
+  "fin_consulta_utc": "2026-12-09T14:36:20.259791+00:00",
+  "completa": false,
+  "total_unicos": 5,
+  "familias": [
+    {
+      "familia": "todas",
+      "completa": false,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "familia": "mantenimiento",
+      "completa": false,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "familia": "electricidad",
+      "completa": false,
+      "paginas": [
+        {
+          "inicio": 1,
+          "total": 2,
+          "ids": 2,
+          "fichas": 1
+        }
+      ],
+      "errores": [
+        {
+          "pagina": 1,
+          "error": "Fichas incompletas",
+          "detalle": [
+            {
+              "id": "F15CB583DDADA737C1258EC8000B335C",
+              "error": "Error: SINTRAFOR devuelve HTTP 522"
+            }
+          ]
+        },
+        {
+          "error": "Total anunciado no coincide o no verificable",
+          "totales": [
+            2
+          ],
+          "recuperados": 1
+        }
+      ]
+    },
+    {
+      "familia": "mecanica",
+      "completa": false,
+      "paginas": [
+        {
+          "inicio": 1,
+          "total": 5,
+          "ids": 5,
+          "fichas": 4
+        }
+      ],
+      "errores": [
+        {
+          "pagina": 1,
+          "error": "Fichas incompletas",
+          "detalle": [
+            {
+              "id": "C28C487CC4AAEBF8C1258EC8000B325C",
+              "error": "Error: SINTRAFOR devuelve HTTP 522"
+            }
+          ]
+        },
+        {
+          "error": "Total anunciado no coincide o no verificable",
+          "totales": [
+            5
+          ],
+          "recuperados": 4
+        }
+      ]
+    },
+    {
+      "familia": "energia",
+      "completa": false,
+      "error": "HTTP Error 502: Bad Gateway"
+    }
+  ],
+  "errores": [
+    "El total general no coincide con la union de IDs"
+  ],
+  "cursos": [
+    {
+      "id": "51DC6623F4F8DF9CC1258EC8000B3399",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/51DC6623F4F8DF9CC1258EC8000B3399",
+      "expediente": "2026/1435",
+      "codigo": "EFMEC0108",
+      "curso": "FABRICACION Y MONTAJE DE INSTALACIONES DE TUBERIA INDUSTRIAL",
+      "centro": "CENTRO INTEGRADO DE FORMACIÓN PROFESIONAL DE AVILÉS",
+      "localidad": "AVILÉS",
+      "direccion": "CALLE MARQUÉS, S/N AVILÉS (AVILES) 33402 ASTURIAS (ESPAÑA)",
+      "telefono": "985545322",
+      "familia": "FABRICACIÓN MECÁNICA",
+      "colectivo": "DESEMPLEADOS EN GENERAL",
+      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
+      "plazas": "10",
+      "horas": "530",
+      "horario": "LUNES a VIERNES de 15:30 h. a 21:30 h. [&lt;br&gt;]",
+      "inicio": "19/02/2027",
+      "fin": "25/06/2027",
+      "apertura_preinscripcion": "05/12/2026",
+      "cierre_preinscripcion": "09/12/2026",
+      "preinscripcion_abierta": "Si",
+      "seleccion": "01/02/2027",
+      "hora_seleccion": "16:00",
+      "certificado": "SI",
+      "titulacion": "TITULACIÓN COMPLETA",
+      "practicas_empresa": "NO",
+      "teleformacion": "NO",
+      "requisitos": "- Título de la ESO | - Certificado de profesionalidad de nivel 2 | - Certificado de profesionalidad de nivel 1 de la misma familia y área profesional. | - Cumplir el requisito académico de acceso a los ciclos formativos de grado medio o bien haber superado las correspondientes pruebas de acceso reguladas por las administraciones educativas. | - Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | - Tener las competencias clave necesarias, de acuerdo con lo recogido en el anexo IV del real decreto 34/2008, para cursar con aprovechamiento la formación correspondiente al certificado de profesionalidad. ",
+      "objetivos": "Realizar operaciones de elaboración, ensamble y montaje de tuberías, accesorios y elementos incorporados, así como operaciones básicas de unión, siguiendo los procedimientos establecidos, interpretando planos y documentación técnica, atendiendo y respetando en todo momento las normas de calidad, medio ambiente y prevención de riesgos laborales.",
+      "fecha_servidor": "09/12/2026"
+    },
+    {
+      "id": "7D6B2BE9269593E0C1258EC8000B32E1",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/7D6B2BE9269593E0C1258EC8000B32E1",
+      "expediente": "2026/1451",
+      "codigo": "EFMEH0109",
+      "curso": "MECANIZADO POR ARRANQUE DE VIRUTA",
+      "centro": "C.I.F.P. SECTORES INDUSTRIAL Y DE SERVICIOS",
+      "localidad": "GIJÓN",
+      "direccion": "CALLE LUIS MOYA BLANCO, 335 GIJÓN (GIJON) 33203 ASTURIAS (ESPAÑA)",
+      "telefono": "985185500",
+      "familia": "FABRICACIÓN MECÁNICA",
+      "colectivo": "DESEMPLEADOS EN GENERAL",
+      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
+      "plazas": "10",
+      "horas": "630",
+      "horario": "LUNES a VIERNES de 15:00 h. a 21:15 h. [&lt;br&gt;]",
+      "inicio": "21/12/2026",
+      "fin": "24/05/2027",
+      "apertura_preinscripcion": "05/12/2026",
+      "cierre_preinscripcion": "09/12/2026",
+      "preinscripcion_abierta": "Si",
+      "seleccion": "16/12/2026",
+      "hora_seleccion": "10:00",
+      "certificado": "SI",
+      "titulacion": "TITULACIÓN COMPLETA",
+      "practicas_empresa": "NO",
+      "teleformacion": "NO",
+      "requisitos": "Poseer alguna de las siguientes titulaciones EGB, ESO, CFGM, CFGS, Bachiller",
+      "objetivos": "Realizar procesos de mecanizado por arranque de viruta",
+      "fecha_servidor": "09/12/2026"
+    },
+    {
+      "id": "7F412563677C1B21C1258EC8000B320A",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/7F412563677C1B21C1258EC8000B320A",
+      "expediente": "2026/1362",
+      "codigo": "EFMEC0119_2",
+      "curso": "SOLDADURA POR ARCO BAJO GAS PROTECTOR CON ELECTRODO CONSUMIBLE, SOLDEO MIG/MAG",
+      "centro": "CENTRO DE FORMACIÓN OCUPACIONAL DE AVILÉS",
+      "localidad": "AVILÉS",
+      "direccion": "AVENIDA DE ALEMANIA, 76 AVILÉS (AVILES) 33400 ASTURIAS (ESPAÑA)",
+      "telefono": "985569004",
+      "familia": "FABRICACIÓN MECÁNICA",
+      "colectivo": "INDISTINTO",
+      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
+      "plazas": "10",
+      "horas": "490",
+      "horario": "LUNES a VIERNES de 08:00 h. a 14:00 h. [&lt;br&gt;]",
+      "inicio": "18/12/2026",
+      "fin": "04/05/2027",
+      "apertura_preinscripcion": "11/11/2026",
+      "cierre_preinscripcion": "15/11/2026",
+      "preinscripcion_abierta": "No",
+      "seleccion": "11/12/2026",
+      "hora_seleccion": "",
+      "certificado": "SI",
+      "titulacion": "TITULACIÓN COMPLETA",
+      "practicas_empresa": "NO",
+      "teleformacion": "NO",
+      "requisitos": "Estar en posesión de, al menos, uno de los siguientes requisitos: | a)\tEstar en posesión del título de Educación Secundaria Obligatoria  | b)\tEstar en posesión de un certificado de profesionalidad de nivel 2.  | c)\tEstar en posesión de un certificado de profesionalidad de nivel 1 de la Familia Profesional: FABRICACIÓN MECÁNICA y del Área profesional: CONSTRUCCIONES METÁLICAS | d)\tCumplir el requisito académico de acceso a los ciclos formativos de grado medio, o bien haber superado las correspondientes pruebas de acceso reguladas por las administraciones educativas.  | e)\tTener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años.  | f)\tTener certificadas las competencias clave de este nivel, necesarias para cursar con aprovechamiento la formación correspondiente al certificado de profesionalidad, O BIEN SUPERARLAS EL DÍA DE LA PRUEBA DE ACCESO ",
+      "objetivos": "Realizar las operaciones de soldeo por arco bajo gas protector con electrodo consumible, soldeo «MIG/MAG», de acuerdo con | la información aportada por los planos, especifcaciones técnicas, especifcaciones de los procedimientos de soldeo e instrucciones de trabajo, cumpliendo | los estándares de calidad y la normativa aplicable sobre prevención de riesgos laborales y de protección del medioambiente.",
+      "fecha_servidor": "09/12/2026"
+    },
+    {
+      "id": "8D110E37F0E88E5AC1258EC8000B3386",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/8D110E37F0E88E5AC1258EC8000B3386",
+      "expediente": "2026/1434",
+      "codigo": "EELEM0111",
+      "curso": "MONTAJE Y MANTENIMIENTO DE SISTEMAS DOMOTICOS E INMOTICOS",
+      "centro": "CENTRO INTEGRADO DE FORMACIÓN PROFESIONAL DE AVILÉS",
+      "localidad": "AVILÉS",
+      "direccion": "CALLE MARQUÉS, S/N AVILÉS (AVILES) 33402 ASTURIAS (ESPAÑA)",
+      "telefono": "985545322",
+      "familia": "ELECTRICIDAD Y ELECTRÓNICA",
+      "colectivo": "DESEMPLEADOS EN GENERAL",
+      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
+      "plazas": "10",
+      "horas": "480",
+      "horario": "LUNES a VIERNES de 15:30 h. a 21:30 h. [&lt;br&gt;]",
+      "inicio": "01/02/2027",
+      "fin": "28/05/2027",
+      "apertura_preinscripcion": "05/12/2026",
+      "cierre_preinscripcion": "09/12/2026",
+      "preinscripcion_abierta": "Si",
+      "seleccion": "20/01/2027",
+      "hora_seleccion": "17:00",
+      "certificado": "SI",
+      "titulacion": "TITULACIÓN COMPLETA",
+      "practicas_empresa": "NO",
+      "teleformacion": "NO",
+      "requisitos": "- Título de la ESO | - Certificado de profesionalidad de nivel 2 | - Certificado de profesionalidad de nivel 1 de la misma familia y área profesional. | - Cumplir el requisito académico de acceso a los ciclos formativos de grado medio o bien haber superado las correspondientes pruebas de acceso reguladas por las administraciones educativas. | - Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | - Tener las competencias clave necesarias, de acuerdo con lo recogido en el anexo IV del real decreto 34/2008, para cursar con aprovechamiento la formación correspondiente al certificado de profesionalidad. ",
+      "objetivos": "Montar y mantener sistemas domóticos e inmóticos, aplicando las técnicas y los procedimientos requeridos en cada caso, consiguiendo los criterios de calidad, cumpliendo los planes de prevención de riesgos laborales y medioambientales de la empresa, y la normativa de aplicación vigente. ",
+      "fecha_servidor": "09/12/2026"
+    },
+    {
+      "id": "F64801A455921FD7C1258EC8000B3245",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/F64801A455921FD7C1258EC8000B3245",
+      "expediente": "2026/1389",
+      "codigo": "EFMEC0119_2",
+      "curso": "SOLDADURA POR ARCO BAJO GAS PROTECTOR CON ELECTRODO CONSUMIBLE, SOLDEO MIG/MAG",
+      "centro": "CENTRO NACIONAL DE FORMACION OCUPACIONAL DE OVIEDO",
+      "localidad": "CERDEÑO",
+      "direccion": "POLIGONO DEL ESPÍRITU SANTO, S/N CERDEÑO (OVIEDO) 33010 ASTURIAS (ESPAÑA)",
+      "telefono": "985792886",
+      "familia": "FABRICACIÓN MECÁNICA",
+      "colectivo": "DESEMPLEADOS EN GENERAL",
+      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
+      "plazas": "12",
+      "horas": "490",
+      "horario": "LUNES a VIERNES de 08:30 h. a 14:30 h. [&lt;br&gt;]",
+      "inicio": "25/01/2027",
+      "fin": "24/05/2027",
+      "apertura_preinscripcion": "09/12/2026",
+      "cierre_preinscripcion": "13/12/2026",
+      "preinscripcion_abierta": "Si",
+      "seleccion": "14/01/2027",
+      "hora_seleccion": "10:30",
+      "certificado": "SI",
+      "titulacion": "TITULACIÓN COMPLETA",
+      "practicas_empresa": "NO",
+      "teleformacion": "NO",
+      "requisitos": "Se debe cumplir alguno de los siguientes requisitos: | - Título de la ESO | - Certificado profesional de nivel 2 | - Certificado profesional de nivel 1 de la misma familia y área profesional | - Tener el acceso a los ciclos formativos de grado medio o bien haber superado las correspondientes pruebas de acceso. | - Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | - Tener las competencias básicas necesarias para cursar con aprovechamiento la formación correspondiente al certificado profesional | - No se podrá formalizar la matrícula si el alumno ha causado baja en otro curso y no ha transcurrido al menos un mes entre dicha baja y la fecha de inicio del presente certificado profesional de Soldadura por arco bajo gas protector con electrodo consumible, soldeo MIG-MAG.",
+      "objetivos": "ESTE CERTIFICADO TIENE FORMACIÓN EN EMPRESA. | Realizar las operaciones de soldeo por arco bajo gas protector con electrodo consumible, soldeo «MIG/MAG», de acuerdo con | la información aportada por los planos, especificaciones técnicas, especificaciones de los procedimientos de soldeo e instrucciones de trabajo, cumpliendo | los estándares de calidad y la normativa aplicable sobre prevención de riesgos laborales y de protección del medioambiente.\t ",
+      "fecha_servidor": "09/12/2026"
+    }
+  ]
+}
