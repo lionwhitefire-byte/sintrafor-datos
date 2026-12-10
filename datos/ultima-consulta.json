@@ -1,14 +1,27 @@
 {
   "fuente": "SINTRAFOR via Cloudflare Worker",
-  "inicio_consulta_utc": "2026-12-10T08:20:15.966127+00:00",
-  "fin_consulta_utc": "2026-12-10T08:29:07.452912+00:00",
+  "inicio_consulta_utc": "2026-12-10T08:48:47.985264+00:00",
+  "fin_consulta_utc": "2026-12-10T08:56:56.901460+00:00",
   "completa": false,
   "total_unicos": 2,
   "familias": [
     {
       "familia": "todas",
       "completa": false,
-      "error": "HTTP Error 502: Bad Gateway"
+      "paginas": [],
+      "errores": [
+        {
+          "pagina": 1,
+          "error": "The read operation timed out"
+        },
+        {
+          "error": "Total anunciado no coincide o no verificable",
+          "totales": [],
+          "recuperados": 0
+        }
+      ],
+      "ids_detectados": [],
+      "ids_pendientes": []
     },
     {
       "familia": "mantenimiento",
@@ -47,6 +60,14 @@
           ],
           "recuperados": 0
         }
+      ],
+      "ids_detectados": [
+        "B6179B5D5119335CC1258EC9000B45D3",
+        "DD6F5344D3DB6286C1258EC9000B43DA"
+      ],
+      "ids_pendientes": [
+        "B6179B5D5119335CC1258EC9000B45D3",
+        "DD6F5344D3DB6286C1258EC9000B43DA"
       ]
     },
     {
@@ -86,6 +107,14 @@
           ],
           "recuperados": 0
         }
+      ],
+      "ids_detectados": [
+        "33DF5B40FB812D08C1258EC9000B4436",
+        "D6D9562B7E896F26C1258EC9000B444C"
+      ],
+      "ids_pendientes": [
+        "33DF5B40FB812D08C1258EC9000B4436",
+        "D6D9562B7E896F26C1258EC9000B444C"
       ]
     },
     {
@@ -125,13 +154,77 @@
           ],
           "recuperados": 2
         }
+      ],
+      "ids_detectados": [
+        "0BE3C69846811F90C1258EC9000B4211",
+        "2B1D102A40214358C1258EC9000B4394",
+        "6CE2EB34F2FB08DDC1258EC9000B42C3",
+        "7B9C28B8B8738910C1258EC9000B4469",
+        "C5FD4614C4FB3CB0C1258EC9000B429A"
+      ],
+      "ids_pendientes": [
+        "0BE3C69846811F90C1258EC9000B4211",
+        "2B1D102A40214358C1258EC9000B4394",
+        "C5FD4614C4FB3CB0C1258EC9000B429A"
       ]
     },
     {
       "familia": "energia",
       "completa": false,
+      "paginas": [],
+      "errores": [
+        {
+          "pagina": 1,
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "error": "Total anunciado no coincide o no verificable",
+          "totales": [],
+          "recuperados": 0
+        }
+      ],
+      "ids_detectados": [],
+      "ids_pendientes": []
+    }
+  ],
+  "reintentos_individuales": [
+    {
+      "id": "0BE3C69846811F90C1258EC9000B4211",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "2B1D102A40214358C1258EC9000B4394",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "33DF5B40FB812D08C1258EC9000B4436",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "B6179B5D5119335CC1258EC9000B45D3",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "C5FD4614C4FB3CB0C1258EC9000B429A",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "D6D9562B7E896F26C1258EC9000B444C",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "DD6F5344D3DB6286C1258EC9000B43DA",
       "error": "HTTP Error 502: Bad Gateway"
     }
+  ],
+  "ids_pendientes": [
+    "0BE3C69846811F90C1258EC9000B4211",
+    "2B1D102A40214358C1258EC9000B4394",
+    "33DF5B40FB812D08C1258EC9000B4436",
+    "B6179B5D5119335CC1258EC9000B45D3",
+    "C5FD4614C4FB3CB0C1258EC9000B429A",
+    "D6D9562B7E896F26C1258EC9000B444C",
+    "DD6F5344D3DB6286C1258EC9000B43DA"
   ],
   "errores": [
     "El total general no coincide con la union de IDs"
