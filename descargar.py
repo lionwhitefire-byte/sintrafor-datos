@@ -65,17 +65,33 @@ for key in FAMILIES:
         results.append({"familia":key,"completa":False,"error":str(e)})
     time.sleep(2)
 # Retry individual failed records without downloading the whole page again.
-pending=sorted({i for f in results for i in f.get("ids_pendientes",[])}-set(records))
+# Durable queue: a failed listing must not erase the unresolved IDs from earlier runs.
+# Seed restored from the actual 2026-12-10 snapshot (commit 4db55c5).
+seed=set(["0BE3C69846811F90C1258EC9000B4211","2B1D102A40214358C1258EC9000B4394","33DF5B40FB812D08C1258EC9000B4436","B6179B5D5119335CC1258EC9000B45D3","C5FD4614C4FB3CB0C1258EC9000B429A","D6D9562B7E896F26C1258EC9000B444C","DD6F5344D3DB6286C1258EC9000B43DA"])
+queue_path=out/"pendientes.json"
+queue={}
+if queue_path.exists():
+    queue=json.loads(queue_path.read_text(encoding="utf-8"))
+    if not isinstance(queue,dict): raise ValueError("Cola persistente invalida")
+else:
+    queue={i:{"primera_deteccion":"2026-12-10","intentos":0} for i in seed}
+for i in {i for f in results for i in f.get("ids_pendientes",[])}:
+    queue.setdefault(i,{"primera_deteccion":started[:10],"intentos":0})
+for i in records: queue.pop(i,None)
+pending=sorted(queue,key=lambda i:(queue[i].get("ultimo_intento",""),i))
 reintentos=[]
 for ident in pending:
     if time.monotonic()+65>deadline:
         reintentos.append({"id":ident,"error":"Presupuesto agotado; pendiente"});continue
+    queue[ident]["ultimo_intento"]=now()
+    queue[ident]["intentos"]=queue[ident].get("intentos",0)+1
     try:
         d=get({"id":ident},attempts=1)
         row=d.get("ficha",d)
         if not isinstance(row,dict) or str(row.get("id","")).upper()!=ident or not row.get("expediente") or not row.get("curso"):
             raise ValueError("Respuesta individual no validada")
         records[ident]=row
+        queue.pop(ident,None)
         reintentos.append({"id":ident,"recuperado":True})
     except Exception as e:
         reintentos.append({"id":ident,"error":str(e)})
@@ -87,6 +103,9 @@ allfam=next((x for x in results if x["familia"]=="todas"),{})
 expected=allfam.get("paginas",[{}])[0].get("total") if allfam.get("paginas") else None
 if expected!=len(records): complete=False;errors.append("El total general no coincide con la union de IDs")
 snapshot={"fuente":"SINTRAFOR via Cloudflare Worker","inicio_consulta_utc":started,"fin_consulta_utc":now(),"completa":complete,"total_unicos":len(records),"familias":results,"reintentos_individuales":reintentos,"ids_pendientes":sorted(set(pending)-set(records)),"errores":errors,"cursos":sorted(records.values(),key=lambda x:x["id"])}
+save("pendientes.json",queue)
 save("ultima-consulta.json",snapshot)
+# Preserve latest nonempty snapshot separately, never promote it as current on a failed run.
+if records: save("ultima-con-fichas.json",snapshot)
 if complete: save("ultima-completa.json",snapshot)
 print(json.dumps({k:v for k,v in snapshot.items() if k!="cursos"},ensure_ascii=False))
