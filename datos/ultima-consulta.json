@@ -1,9 +1,9 @@
 {
   "fuente": "SINTRAFOR via Cloudflare Worker",
-  "inicio_consulta_utc": "2026-12-11T08:08:40.062641+00:00",
-  "fin_consulta_utc": "2026-12-11T08:12:48.655653+00:00",
+  "inicio_consulta_utc": "2026-12-11T08:48:19.991696+00:00",
+  "fin_consulta_utc": "2026-12-11T08:55:10.638012+00:00",
   "completa": false,
-  "total_unicos": 0,
+  "total_unicos": 2,
   "familias": [
     {
       "familia": "todas",
@@ -26,20 +26,49 @@
     {
       "familia": "mantenimiento",
       "completa": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "inicio": 1,
+          "total": 2,
+          "ids": 2,
+          "fichas": 0
+        }
+      ],
       "errores": [
         {
           "pagina": 1,
-          "error": "HTTP Error 502: Bad Gateway"
+          "error": "Fichas incompletas",
+          "detalle": [
+            {
+              "id": "5A2143D7E0B1C6B4C1258ECA000B1AE7",
+              "error": "Error: SINTRAFOR devuelve HTTP 522"
+            },
+            {
+              "id": "B2F9104DDC1AB354C1258ECA000B1C3E",
+              "error": "Error: SINTRAFOR devuelve HTTP 522"
+            }
+          ]
+        },
+        {
+          "pagina": 1,
+          "error": "Pagina vacia no confirmada"
         },
         {
           "error": "Total anunciado no coincide o no verificable",
-          "totales": [],
+          "totales": [
+            2
+          ],
           "recuperados": 0
         }
       ],
-      "ids_detectados": [],
-      "ids_pendientes": []
+      "ids_detectados": [
+        "5A2143D7E0B1C6B4C1258ECA000B1AE7",
+        "B2F9104DDC1AB354C1258ECA000B1C3E"
+      ],
+      "ids_pendientes": [
+        "5A2143D7E0B1C6B4C1258ECA000B1AE7",
+        "B2F9104DDC1AB354C1258ECA000B1C3E"
+      ]
     },
     {
       "familia": "electricidad",
@@ -96,10 +125,118 @@
       "ids_pendientes": []
     }
   ],
-  "reintentos_individuales": [],
-  "ids_pendientes": [],
+  "reintentos_individuales": [
+    {
+      "id": "0BE3C69846811F90C1258EC9000B4211",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "2B1D102A40214358C1258EC9000B4394",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "33DF5B40FB812D08C1258EC9000B4436",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "5A2143D7E0B1C6B4C1258ECA000B1AE7",
+      "recuperado": true
+    },
+    {
+      "id": "B2F9104DDC1AB354C1258ECA000B1C3E",
+      "recuperado": true
+    },
+    {
+      "id": "B6179B5D5119335CC1258EC9000B45D3",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "C5FD4614C4FB3CB0C1258EC9000B429A",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "D6D9562B7E896F26C1258EC9000B444C",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "DD6F5344D3DB6286C1258EC9000B43DA",
+      "error": "HTTP Error 502: Bad Gateway"
+    }
+  ],
+  "ids_pendientes": [
+    "0BE3C69846811F90C1258EC9000B4211",
+    "2B1D102A40214358C1258EC9000B4394",
+    "33DF5B40FB812D08C1258EC9000B4436",
+    "B6179B5D5119335CC1258EC9000B45D3",
+    "C5FD4614C4FB3CB0C1258EC9000B429A",
+    "D6D9562B7E896F26C1258EC9000B444C",
+    "DD6F5344D3DB6286C1258EC9000B43DA"
+  ],
   "errores": [
     "El total general no coincide con la union de IDs"
   ],
-  "cursos": []
+  "cursos": [
+    {
+      "id": "5A2143D7E0B1C6B4C1258ECA000B1AE7",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/5A2143D7E0B1C6B4C1258ECA000B1AE7",
+      "expediente": "2026/1460",
+      "codigo": "EIMAI0110",
+      "curso": "INSTALACIÓN Y MANTENIMIENTO DE SISTEMAS DE AISLAMIENTO TÉRMICO, ACÚSTICO Y PROTECCIÓN PASIVA CONTRA EL FUEGO",
+      "centro": "CENTRO INTEGRADO DE F.P. DE MANTENIMIENTO Y SERVICIOS A LA PRODUCCIÓN DE LANGREO",
+      "localidad": "LANGREO",
+      "direccion": "CALLE ALTOS HORNOS, S/N LANGREO (LANGREO) 33930 ASTURIAS (ESPAÑA)",
+      "telefono": "985678731",
+      "familia": "INSTALACIÓN Y MANTENIMIENTO",
+      "colectivo": "DESEMPLEADOS EN GENERAL",
+      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
+      "plazas": "12",
+      "horas": "620",
+      "horario": "LUNES a VIERNES de 08:30 h. a 14:30 h. [&lt;br&gt;]",
+      "inicio": "28/01/2027",
+      "fin": "08/07/2027",
+      "apertura_preinscripcion": "08/12/2026",
+      "cierre_preinscripcion": "12/12/2026",
+      "preinscripcion_abierta": "Si",
+      "seleccion": "21/01/2027",
+      "hora_seleccion": "10:00",
+      "certificado": "SI",
+      "titulacion": "TITULACIÓN COMPLETA",
+      "practicas_empresa": "NO",
+      "teleformacion": "NO",
+      "requisitos": "Deberán cumplir alguno de los requisitos siguientes: | a) Estar en posesión del Título de Graduado en Educación Secundaria Obligatoria. | b) Estar en posesión de un certificado de profesionalidad del mismo nivel del módulo o módulos formativos y/o del certificado de profesionalidad al que desea acceder. | c) Estar en posesión de un certificado de profesionalidad de nivel 1 de la misma familia y área profesional. | d) Cumplir el requisito académico de acceso a los ciclos formativos de grado medio, o bien haber superado las correspondientes pruebas de acceso reguladas por las administraciones educativas. | e) Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | f) Tener las competencias clave necesarias, de acuerdo con lo recogido en el anexo IV del real decreto 34/2008, para cursar con aprovechamiento la formación correspondiente al certificado de profesionalidad. | EL MISMO DÍA DE LA SELECCIÓN SE REALIZARÁ UNA PRUEBA DE COMPETENCIAS CLAVE N2 (MATEMÁTICAS Y LENGUA) A AQUELLOS QUE NO CUMPLAN NINGUNO DE LOS REQUISITOS DE ACCESO, PARA MAS INFORMACIÓN LLAMAR AL 985674114.",
+      "objetivos": "Realizar operaciones de prefabricación en planta, instalación, mantenimiento y reparación de sistemas de aislamiento térmico, acústico y de protección pasiva contra el fuego, en equipos e instalaciones ubicados en industrias, navíos y edificios, de acuerdo con procedimientos, planes de montaje y mantenimiento establecidos, con lacalidad requerida, cumpliendo con la normativa y reglamentación vigente, así como con los planes de prevención de riesgos laborales y medioambientales\t ",
+      "fecha_servidor": "11/12/2026"
+    },
+    {
+      "id": "B2F9104DDC1AB354C1258ECA000B1C3E",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/B2F9104DDC1AB354C1258ECA000B1C3E",
+      "expediente": "2026/1566",
+      "codigo": "EIMAI0030",
+      "curso": "AUTOMATIZACIÓN Y MONTAJE DE INSTALACIONES. NIVEL BÁSICO",
+      "centro": "CENTRO DE FORMACIÓN OCUPACIONAL DE AVILÉS",
+      "localidad": "AVILÉS",
+      "direccion": "AVENIDA DE ALEMANIA, 76 AVILÉS (AVILES) 33400 ASTURIAS (ESPAÑA)",
+      "telefono": "985569004",
+      "familia": "INSTALACIÓN Y MANTENIMIENTO",
+      "colectivo": "INDISTINTO",
+      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
+      "plazas": "15",
+      "horas": "275",
+      "horario": "LUNES a VIERNES de 08:30 h. a 14:30 h. [&lt;br&gt;]",
+      "inicio": "22/03/2027",
+      "fin": "02/06/2027",
+      "apertura_preinscripcion": "05/12/2026",
+      "cierre_preinscripcion": "09/12/2026",
+      "preinscripcion_abierta": "No",
+      "seleccion": "16/03/2027",
+      "hora_seleccion": "",
+      "certificado": "NO",
+      "titulacion": "TITULACIÓN COMPLETA",
+      "practicas_empresa": "NO",
+      "teleformacion": "NO",
+      "requisitos": "Cumplir como mínimo alguno de los siguientes requisitos: | -Título de Técnico (FP Grado medio) o equivalente | En caso de no tener la titulación requerida: | - Experiencia profesional de, al menos, 6 meses en montaje y mantenimiento de instalaciones. | Las titulaciones académicas estarán relacionadas con la familia profesional de Instalación y Mantenimiento o Electricidad y Electrónica. | Es necesario manejo habitual de equipo informático. | Se podrán establece pruebas de conocimientos para el acceso al curso, sobre todo en caso de no tener la titulación requerida.",
+      "objetivos": "Diseñar programas de control de instalaciones con el software adecuado, así como los esquemas de conexionado de los equipos de control, para la puesta en marcha a través de autómatas programables, verificando su correcto funcionamiento y cumpliendo con la normativa específica en condiciones de seguridad y respeto medioambiental.",
+      "fecha_servidor": "11/12/2026"
+    }
+  ]
 }
