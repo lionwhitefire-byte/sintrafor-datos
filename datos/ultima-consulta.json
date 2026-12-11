@@ -1,9 +1,9 @@
 {
   "fuente": "SINTRAFOR via Cloudflare Worker",
-  "inicio_consulta_utc": "2026-12-10T08:48:47.985264+00:00",
-  "fin_consulta_utc": "2026-12-10T08:56:56.901460+00:00",
+  "inicio_consulta_utc": "2026-12-11T08:08:40.062641+00:00",
+  "fin_consulta_utc": "2026-12-11T08:12:48.655653+00:00",
   "completa": false,
-  "total_unicos": 2,
+  "total_unicos": 0,
   "familias": [
     {
       "familia": "todas",
@@ -12,7 +12,7 @@
       "errores": [
         {
           "pagina": 1,
-          "error": "The read operation timed out"
+          "error": "HTTP Error 502: Bad Gateway"
         },
         {
           "error": "Total anunciado no coincide o no verificable",
@@ -26,147 +26,56 @@
     {
       "familia": "mantenimiento",
       "completa": false,
-      "paginas": [
-        {
-          "inicio": 1,
-          "total": 2,
-          "ids": 2,
-          "fichas": 0
-        }
-      ],
+      "paginas": [],
       "errores": [
         {
           "pagina": 1,
-          "error": "Fichas incompletas",
-          "detalle": [
-            {
-              "id": "DD6F5344D3DB6286C1258EC9000B43DA",
-              "error": "Error: SINTRAFOR devuelve HTTP 522"
-            },
-            {
-              "id": "B6179B5D5119335CC1258EC9000B45D3",
-              "error": "Error: SINTRAFOR devuelve HTTP 522"
-            }
-          ]
-        },
-        {
-          "pagina": 1,
-          "error": "Pagina vacia no confirmada"
+          "error": "HTTP Error 502: Bad Gateway"
         },
         {
           "error": "Total anunciado no coincide o no verificable",
-          "totales": [
-            2
-          ],
+          "totales": [],
           "recuperados": 0
         }
       ],
-      "ids_detectados": [
-        "B6179B5D5119335CC1258EC9000B45D3",
-        "DD6F5344D3DB6286C1258EC9000B43DA"
-      ],
-      "ids_pendientes": [
-        "B6179B5D5119335CC1258EC9000B45D3",
-        "DD6F5344D3DB6286C1258EC9000B43DA"
-      ]
+      "ids_detectados": [],
+      "ids_pendientes": []
     },
     {
       "familia": "electricidad",
       "completa": false,
-      "paginas": [
-        {
-          "inicio": 1,
-          "total": 2,
-          "ids": 2,
-          "fichas": 0
-        }
-      ],
+      "paginas": [],
       "errores": [
         {
           "pagina": 1,
-          "error": "Fichas incompletas",
-          "detalle": [
-            {
-              "id": "33DF5B40FB812D08C1258EC9000B4436",
-              "error": "Error: SINTRAFOR devuelve HTTP 522"
-            },
-            {
-              "id": "D6D9562B7E896F26C1258EC9000B444C",
-              "error": "Error: SINTRAFOR devuelve HTTP 522"
-            }
-          ]
-        },
-        {
-          "pagina": 1,
-          "error": "Pagina vacia no confirmada"
+          "error": "HTTP Error 502: Bad Gateway"
         },
         {
           "error": "Total anunciado no coincide o no verificable",
-          "totales": [
-            2
-          ],
+          "totales": [],
           "recuperados": 0
         }
       ],
-      "ids_detectados": [
-        "33DF5B40FB812D08C1258EC9000B4436",
-        "D6D9562B7E896F26C1258EC9000B444C"
-      ],
-      "ids_pendientes": [
-        "33DF5B40FB812D08C1258EC9000B4436",
-        "D6D9562B7E896F26C1258EC9000B444C"
-      ]
+      "ids_detectados": [],
+      "ids_pendientes": []
     },
     {
       "familia": "mecanica",
       "completa": false,
-      "paginas": [
-        {
-          "inicio": 1,
-          "total": 5,
-          "ids": 5,
-          "fichas": 2
-        }
-      ],
+      "paginas": [],
       "errores": [
         {
           "pagina": 1,
-          "error": "Fichas incompletas",
-          "detalle": [
-            {
-              "id": "0BE3C69846811F90C1258EC9000B4211",
-              "error": "Error: SINTRAFOR devuelve HTTP 522"
-            },
-            {
-              "id": "2B1D102A40214358C1258EC9000B4394",
-              "error": "Error: SINTRAFOR devuelve HTTP 522"
-            },
-            {
-              "id": "C5FD4614C4FB3CB0C1258EC9000B429A",
-              "error": "Error: SINTRAFOR devuelve HTTP 522"
-            }
-          ]
+          "error": "HTTP Error 502: Bad Gateway"
         },
         {
           "error": "Total anunciado no coincide o no verificable",
-          "totales": [
-            5
-          ],
-          "recuperados": 2
+          "totales": [],
+          "recuperados": 0
         }
       ],
-      "ids_detectados": [
-        "0BE3C69846811F90C1258EC9000B4211",
-        "2B1D102A40214358C1258EC9000B4394",
-        "6CE2EB34F2FB08DDC1258EC9000B42C3",
-        "7B9C28B8B8738910C1258EC9000B4469",
-        "C5FD4614C4FB3CB0C1258EC9000B429A"
-      ],
-      "ids_pendientes": [
-        "0BE3C69846811F90C1258EC9000B4211",
-        "2B1D102A40214358C1258EC9000B4394",
-        "C5FD4614C4FB3CB0C1258EC9000B429A"
-      ]
+      "ids_detectados": [],
+      "ids_pendientes": []
     },
     {
       "familia": "energia",
@@ -187,110 +96,10 @@
       "ids_pendientes": []
     }
   ],
-  "reintentos_individuales": [
-    {
-      "id": "0BE3C69846811F90C1258EC9000B4211",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "id": "2B1D102A40214358C1258EC9000B4394",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "id": "33DF5B40FB812D08C1258EC9000B4436",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "id": "B6179B5D5119335CC1258EC9000B45D3",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "id": "C5FD4614C4FB3CB0C1258EC9000B429A",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "id": "D6D9562B7E896F26C1258EC9000B444C",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "id": "DD6F5344D3DB6286C1258EC9000B43DA",
-      "error": "HTTP Error 502: Bad Gateway"
-    }
-  ],
-  "ids_pendientes": [
-    "0BE3C69846811F90C1258EC9000B4211",
-    "2B1D102A40214358C1258EC9000B4394",
-    "33DF5B40FB812D08C1258EC9000B4436",
-    "B6179B5D5119335CC1258EC9000B45D3",
-    "C5FD4614C4FB3CB0C1258EC9000B429A",
-    "D6D9562B7E896F26C1258EC9000B444C",
-    "DD6F5344D3DB6286C1258EC9000B43DA"
-  ],
+  "reintentos_individuales": [],
+  "ids_pendientes": [],
   "errores": [
     "El total general no coincide con la union de IDs"
   ],
-  "cursos": [
-    {
-      "id": "6CE2EB34F2FB08DDC1258EC9000B42C3",
-      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/6CE2EB34F2FB08DDC1258EC9000B42C3",
-      "expediente": "2026/1390",
-      "codigo": "EFMEC0108",
-      "curso": "FABRICACION Y MONTAJE DE INSTALACIONES DE TUBERIA INDUSTRIAL",
-      "centro": "CENTRO NACIONAL DE FORMACION OCUPACIONAL DE OVIEDO",
-      "localidad": "CERDEÑO",
-      "direccion": "POLIGONO DEL ESPÍRITU SANTO, S/N CERDEÑO (OVIEDO) 33010 ASTURIAS (ESPAÑA)",
-      "telefono": "985792886",
-      "familia": "FABRICACIÓN MECÁNICA",
-      "colectivo": "DESEMPLEADOS EN GENERAL",
-      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
-      "plazas": "12",
-      "horas": "530",
-      "horario": "LUNES a VIERNES de 08:30 h. a 14:30 h. [&lt;br&gt;]",
-      "inicio": "25/01/2027",
-      "fin": "02/06/2027",
-      "apertura_preinscripcion": "09/12/2026",
-      "cierre_preinscripcion": "13/12/2026",
-      "preinscripcion_abierta": "Si",
-      "seleccion": "15/01/2027",
-      "hora_seleccion": "10:30",
-      "certificado": "SI",
-      "titulacion": "TITULACIÓN COMPLETA",
-      "practicas_empresa": "NO",
-      "teleformacion": "NO",
-      "requisitos": "- Título de la ESO | - Certificado profesional de nivel 2 | - Certificado profesional de nivel 1 de la misma familia y área profesional | - Tener el acceso a los ciclos formativos de grado medio o bien haber superado las correspondientes pruebas de acceso. | - Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | - Tener las competencias básicas necesarias para cursar con aprovechamiento la formación correspondiente al certificado profesional | - No se podrá formalizar la matrícula si el alumno ha causado baja en otro curso y no ha transcurrido al menos un mes entre dicha baja y la fecha de inicio del presente certificado profesional de Fabricación y Montaje de Instalaciones de Tubería Industrial.",
-      "objetivos": "ESTE CERTIFICADO TIENE FORMACIÓN EN EMPRESA | Objetivos del certificado profesional | - Realizar operaciones de elaboración, ensamble y montaje de tuberías, accesorios y elementos incorporados, así como | operaciones básicas de unión, siguiendo los procedimientos establecidos, interpretando planos y documentación técnica, atendiendo y respetando en todo | momento las normas de calidad, medio ambiente y prevención de riesgos laborales.",
-      "fecha_servidor": "10/12/2026"
-    },
-    {
-      "id": "7B9C28B8B8738910C1258EC9000B4469",
-      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/7B9C28B8B8738910C1258EC9000B4469",
-      "expediente": "2026/1435",
-      "codigo": "EFMEC0108",
-      "curso": "FABRICACION Y MONTAJE DE INSTALACIONES DE TUBERIA INDUSTRIAL",
-      "centro": "CENTRO INTEGRADO DE FORMACIÓN PROFESIONAL DE AVILÉS",
-      "localidad": "AVILÉS",
-      "direccion": "CALLE MARQUÉS, S/N AVILÉS (AVILES) 33402 ASTURIAS (ESPAÑA)",
-      "telefono": "985545322",
-      "familia": "FABRICACIÓN MECÁNICA",
-      "colectivo": "DESEMPLEADOS EN GENERAL",
-      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
-      "plazas": "10",
-      "horas": "530",
-      "horario": "LUNES a VIERNES de 15:30 h. a 21:30 h. [&lt;br&gt;]",
-      "inicio": "19/02/2027",
-      "fin": "25/06/2027",
-      "apertura_preinscripcion": "09/12/2026",
-      "cierre_preinscripcion": "13/12/2026",
-      "preinscripcion_abierta": "Si",
-      "seleccion": "01/02/2027",
-      "hora_seleccion": "16:00",
-      "certificado": "SI",
-      "titulacion": "TITULACIÓN COMPLETA",
-      "practicas_empresa": "NO",
-      "teleformacion": "NO",
-      "requisitos": "- Título de la ESO | - Certificado de profesionalidad de nivel 2 | - Certificado de profesionalidad de nivel 1 de la misma familia y área profesional. | - Cumplir el requisito académico de acceso a los ciclos formativos de grado medio o bien haber superado las correspondientes pruebas de acceso reguladas por las administraciones educativas. | - Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | - Tener las competencias clave necesarias, de acuerdo con lo recogido en el anexo IV del real decreto 34/2008, para cursar con aprovechamiento la formación correspondiente al certificado de profesionalidad. ",
-      "objetivos": "Realizar operaciones de elaboración, ensamble y montaje de tuberías, accesorios y elementos incorporados, así como operaciones básicas de unión, siguiendo los procedimientos establecidos, interpretando planos y documentación técnica, atendiendo y respetando en todo momento las normas de calidad, medio ambiente y prevención de riesgos laborales.",
-      "fecha_servidor": "10/12/2026"
-    }
-  ]
+  "cursos": []
 }
