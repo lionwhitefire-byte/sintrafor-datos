@@ -1,0 +1,55 @@
+name: Diagnostico directo SINTRAFOR
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/diagnostico-directo.yml'
+permissions:
+  contents: read
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Comprobar origen publico sin Worker
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.error, urllib.parse, json, re, datetime, time
+          from html.parser import HTMLParser
+          class Form(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.fields={}
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=="input" and a.get("name"):
+                      self.fields[a["name"].lower()]=a.get("value","")
+          base="https://sintrafor.asturias.es/sintrafor/"
+          ident="F15CB583DDADA737C1258EC8000B335C"
+          urls={
+              "listado":base+"maparecursos.nsf/SearchForm?Area=FORMACION&Count=10&OpenForm=&Query=FIELD+form+contains+recurso&Start=1",
+              "ficha_control":base+"MapaRecursos.nsf/RecursosFormacion/"+ident,
+              "impresion_control":base+"MapaRecursos.nsf/RecursoImprimir?OpenForm&ParentUNID="+ident,
+              "ficha_pendiente":base+"MapaRecursos.nsf/RecursosFormacion/0BE3C69846811F90C1258EC9000B4211",
+              "otros_cursos":"https://trabajastur.asturias.es/otros-cursos-de-formacion",
+              "convocatorias":"https://trabajastur.asturias.es/2026-2027"
+          }
+          for label,url in urls.items():
+              result={"prueba":label,"url":url,"utc":datetime.datetime.now(datetime.timezone.utc).isoformat()}
+              try:
+                  req=urllib.request.Request(url,headers={"User-Agent":"SINTRAFOR-course-monitor/1.0","Accept":"text/html"})
+                  with urllib.request.urlopen(req,timeout=20) as r:
+                      raw=r.read(2000000)
+                      body=raw.decode(r.headers.get_content_charset() or "utf-8",errors="replace")
+                      result.update(status=r.status,bytes=len(raw),final_url=r.url,content_type=r.headers.get("Content-Type"))
+                  parser=Form();parser.feed(body)
+                  result["campos_publicos"]={k:v for k,v in parser.fields.items() if k in {"docid","codaccion","nombrerecurso","horario","fechainicio_acc","fechafin_acc","fechacaducidad","fechapreinscripcion","preinscripcionabierta","colectivonuevo","codfamilia","expediente"}}
+                  result["ids_en_enlaces"]=sorted(set(x.upper() for x in re.findall(r'RecursosFormacion/([a-fA-F0-9]{32})',body,re.I)))
+                  result["titulo"]=re.sub(r"\s+"," ",re.search(r"<title[^>]*>(.*?)</title>",body,re.I|re.S).group(1)).strip() if re.search(r"<title[^>]*>(.*?)</title>",body,re.I|re.S) else None
+              except urllib.error.HTTPError as e:
+                  result.update(status=e.code,error=str(e))
+              except Exception as e:
+                  result.update(error=type(e).__name__+": "+str(e))
+              print(json.dumps(result,ensure_ascii=False),flush=True)
+              time.sleep(2)
+          PY
