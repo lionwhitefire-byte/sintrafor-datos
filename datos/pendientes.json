@@ -1,37 +1,47 @@
 {
   "D6D9562B7E896F26C1258EC9000B444C": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-12T08:01:31.688179+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-13T08:24:04.192300+00:00"
   },
   "DD6F5344D3DB6286C1258EC9000B43DA": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-12T08:01:53.274909+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-13T08:24:25.527747+00:00"
   },
   "C5FD4614C4FB3CB0C1258EC9000B429A": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-12T08:01:09.879007+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-13T08:23:42.020040+00:00"
   },
   "33DF5B40FB812D08C1258EC9000B4436": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-12T08:00:26.056801+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-13T08:22:57.897546+00:00"
   },
   "B6179B5D5119335CC1258EC9000B45D3": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-12T08:00:47.761417+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-13T08:23:19.764506+00:00"
   },
   "2B1D102A40214358C1258EC9000B4394": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-12T08:00:04.176545+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-13T08:22:35.975513+00:00"
   },
   "0BE3C69846811F90C1258EC9000B4211": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-12T07:59:41.867088+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-13T08:22:14.072170+00:00"
+  },
+  "5A2143D7E0B1C6B4C1258ECA000B1AE7": {
+    "primera_deteccion": "2026-12-13",
+    "intentos": 1,
+    "ultimo_intento": "2026-12-13T08:22:09.498970+00:00"
+  },
+  "B2F9104DDC1AB354C1258ECA000B1C3E": {
+    "primera_deteccion": "2026-12-13",
+    "intentos": 1,
+    "ultimo_intento": "2026-12-13T08:22:11.845283+00:00"
   }
 }
