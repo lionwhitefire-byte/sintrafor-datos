@@ -1,7 +1,7 @@
 {
   "fuente": "SINTRAFOR via Cloudflare Worker",
-  "inicio_consulta_utc": "2026-12-13T08:18:04.911685+00:00",
-  "fin_consulta_utc": "2026-12-13T08:24:46.894650+00:00",
+  "inicio_consulta_utc": "2026-12-14T08:46:15.903696+00:00",
+  "fin_consulta_utc": "2026-12-14T08:53:37.049605+00:00",
   "completa": false,
   "total_unicos": 0,
   "familias": [
@@ -26,49 +26,20 @@
     {
       "familia": "mantenimiento",
       "completa": false,
-      "paginas": [
-        {
-          "inicio": 1,
-          "total": 2,
-          "ids": 2,
-          "fichas": 0
-        }
-      ],
+      "paginas": [],
       "errores": [
         {
           "pagina": 1,
-          "error": "Fichas incompletas",
-          "detalle": [
-            {
-              "id": "5A2143D7E0B1C6B4C1258ECA000B1AE7",
-              "error": "Error: SINTRAFOR devuelve HTTP 522"
-            },
-            {
-              "id": "B2F9104DDC1AB354C1258ECA000B1C3E",
-              "error": "Error: SINTRAFOR devuelve HTTP 522"
-            }
-          ]
-        },
-        {
-          "pagina": 1,
-          "error": "Pagina vacia no confirmada"
+          "error": "HTTP Error 502: Bad Gateway"
         },
         {
           "error": "Total anunciado no coincide o no verificable",
-          "totales": [
-            2
-          ],
+          "totales": [],
           "recuperados": 0
         }
       ],
-      "ids_detectados": [
-        "5A2143D7E0B1C6B4C1258ECA000B1AE7",
-        "B2F9104DDC1AB354C1258ECA000B1C3E"
-      ],
-      "ids_pendientes": [
-        "5A2143D7E0B1C6B4C1258ECA000B1AE7",
-        "B2F9104DDC1AB354C1258ECA000B1C3E"
-      ]
+      "ids_detectados": [],
+      "ids_pendientes": []
     },
     {
       "familia": "electricidad",
