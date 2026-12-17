@@ -1,82 +1,102 @@
 {
   "D6D9562B7E896F26C1258EC9000B444C": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 6,
-    "ultimo_intento": "2026-12-16T07:26:17.826352+00:00"
+    "intentos": 7,
+    "ultimo_intento": "2026-12-17T07:27:44.467202+00:00"
   },
   "DD6F5344D3DB6286C1258EC9000B43DA": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 6,
-    "ultimo_intento": "2026-12-16T07:26:39.262352+00:00"
+    "intentos": 7,
+    "ultimo_intento": "2026-12-17T07:28:05.803817+00:00"
   },
   "C5FD4614C4FB3CB0C1258EC9000B429A": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 6,
-    "ultimo_intento": "2026-12-16T07:25:56.321443+00:00"
+    "intentos": 7,
+    "ultimo_intento": "2026-12-17T07:27:22.295605+00:00"
   },
   "33DF5B40FB812D08C1258EC9000B4436": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 6,
-    "ultimo_intento": "2026-12-16T07:25:13.090999+00:00"
+    "intentos": 7,
+    "ultimo_intento": "2026-12-17T07:26:39.073110+00:00"
   },
   "B6179B5D5119335CC1258EC9000B45D3": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 6,
-    "ultimo_intento": "2026-12-16T07:25:34.847772+00:00"
+    "intentos": 7,
+    "ultimo_intento": "2026-12-17T07:27:00.552282+00:00"
   },
   "2B1D102A40214358C1258EC9000B4394": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 6,
-    "ultimo_intento": "2026-12-16T07:24:50.976896+00:00"
+    "intentos": 7,
+    "ultimo_intento": "2026-12-17T07:26:36.729690+00:00"
   },
   "0BE3C69846811F90C1258EC9000B4211": {
     "primera_deteccion": "2026-12-10",
-    "intentos": 6,
-    "ultimo_intento": "2026-12-16T07:24:29.443142+00:00"
+    "intentos": 7,
+    "ultimo_intento": "2026-12-17T07:26:14.984640+00:00"
   },
   "5A2143D7E0B1C6B4C1258ECA000B1AE7": {
     "primera_deteccion": "2026-12-13",
-    "intentos": 4,
-    "ultimo_intento": "2026-12-16T07:23:46.527123+00:00"
+    "intentos": 5,
+    "ultimo_intento": "2026-12-17T07:25:31.288964+00:00"
   },
   "B2F9104DDC1AB354C1258ECA000B1C3E": {
     "primera_deteccion": "2026-12-13",
-    "intentos": 4,
-    "ultimo_intento": "2026-12-16T07:24:07.898178+00:00"
+    "intentos": 5,
+    "ultimo_intento": "2026-12-17T07:25:53.264872+00:00"
   },
   "802E28B9FD5CE672C1258ECE000B080B": {
     "primera_deteccion": "2026-12-15",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-16T07:23:02.902418+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-17T07:24:48.114946+00:00"
   },
   "771D434B63C940EFC1258ECE000B085A": {
     "primera_deteccion": "2026-12-15",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-16T07:22:41.093922+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-17T07:24:26.400253+00:00"
   },
   "AABCC9C236F51DDFC1258ECE000B0975": {
     "primera_deteccion": "2026-12-15",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-16T07:23:24.872859+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-17T07:25:09.701579+00:00"
   },
   "62119CA9E3096479C1258ECE000B0B03": {
     "primera_deteccion": "2026-12-15",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-16T07:21:35.723972+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-17T07:23:21.094776+00:00"
   },
   "72530136C1FE0A26C1258ECE000B0964": {
     "primera_deteccion": "2026-12-15",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-16T07:22:19.472733+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-17T07:24:04.664624+00:00"
   },
   "3025D8FCF492E564C1258ECE000B0B25": {
     "primera_deteccion": "2026-12-15",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-16T07:21:13.923832+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-17T07:22:59.177308+00:00"
   },
   "6ED306BFD90315F9C1258ECE000B0913": {
     "primera_deteccion": "2026-12-15",
-    "intentos": 2,
-    "ultimo_intento": "2026-12-16T07:21:57.705797+00:00"
+    "intentos": 3,
+    "ultimo_intento": "2026-12-17T07:23:42.862645+00:00"
+  },
+  "3A29F6A5527D8DBCC1258ED0000B25D7": {
+    "primera_deteccion": "2026-12-17",
+    "intentos": 1,
+    "ultimo_intento": "2026-12-17T07:21:43.477506+00:00"
+  },
+  "18150975F031C9BAC1258ED0000B285E": {
+    "primera_deteccion": "2026-12-17",
+    "intentos": 1,
+    "ultimo_intento": "2026-12-17T07:21:14.549434+00:00"
+  },
+  "4685D2E89E22D6A8C1258ED0000B2581": {
+    "primera_deteccion": "2026-12-17",
+    "intentos": 1,
+    "ultimo_intento": "2026-12-17T07:22:04.927660+00:00"
+  },
+  "D4DFF1C30B5555F3C1258ED0000B284A": {
+    "primera_deteccion": "2026-12-17",
+    "intentos": 1,
+    "ultimo_intento": "2026-12-17T07:22:35.522556+00:00"
   }
 }
