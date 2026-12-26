@@ -1,9 +1,9 @@
 {
   "fuente": "SINTRAFOR via Cloudflare Worker",
-  "inicio_consulta_utc": "2026-12-25T07:25:34.276374+00:00",
-  "fin_consulta_utc": "2026-12-25T07:39:24.356153+00:00",
+  "inicio_consulta_utc": "2026-12-26T07:14:55.859366+00:00",
+  "fin_consulta_utc": "2026-12-26T07:30:17.418856+00:00",
   "completa": false,
-  "total_unicos": 0,
+  "total_unicos": 1,
   "familias": [
     {
       "familia": "todas",
@@ -12,7 +12,7 @@
       "errores": [
         {
           "pagina": 1,
-          "error": "HTTP Error 502: Bad Gateway"
+          "error": "The read operation timed out"
         },
         {
           "error": "Total anunciado no coincide o no verificable",
@@ -44,20 +44,46 @@
     {
       "familia": "electricidad",
       "completa": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "inicio": 1,
+          "total": 3,
+          "ids": 3,
+          "fichas": 1
+        }
+      ],
       "errores": [
         {
           "pagina": 1,
-          "error": "HTTP Error 502: Bad Gateway"
+          "error": "Fichas incompletas",
+          "detalle": [
+            {
+              "id": "9199F82C8BE8D05BC1258ED9000B0E9B",
+              "error": "Error: SINTRAFOR devuelve HTTP 522"
+            },
+            {
+              "id": "36C30D51162AD5E7C1258ED9000B0D73",
+              "error": "Error: SINTRAFOR devuelve HTTP 522"
+            }
+          ]
         },
         {
           "error": "Total anunciado no coincide o no verificable",
-          "totales": [],
-          "recuperados": 0
+          "totales": [
+            3
+          ],
+          "recuperados": 1
         }
       ],
-      "ids_detectados": [],
-      "ids_pendientes": []
+      "ids_detectados": [
+        "03EF6E95A8300999C1258ED9000B0E8C",
+        "36C30D51162AD5E7C1258ED9000B0D73",
+        "9199F82C8BE8D05BC1258ED9000B0E9B"
+      ],
+      "ids_pendientes": [
+        "36C30D51162AD5E7C1258ED9000B0D73",
+        "9199F82C8BE8D05BC1258ED9000B0E9B"
+      ]
     },
     {
       "familia": "mecanica",
@@ -97,6 +123,14 @@
     }
   ],
   "reintentos_individuales": [
+    {
+      "id": "36C30D51162AD5E7C1258ED9000B0D73",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "9199F82C8BE8D05BC1258ED9000B0E9B",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
     {
       "id": "D1B36822988656CEC1258ED5000B17E8",
       "error": "HTTP Error 502: Bad Gateway"
@@ -213,6 +247,7 @@
     "2B1D102A40214358C1258EC9000B4394",
     "3025D8FCF492E564C1258ECE000B0B25",
     "33DF5B40FB812D08C1258EC9000B4436",
+    "36C30D51162AD5E7C1258ED9000B0D73",
     "3A29F6A5527D8DBCC1258ED0000B25D7",
     "4685D2E89E22D6A8C1258ED0000B2581",
     "50DB997A5180FB17C1258ED1000B13DB",
@@ -223,6 +258,7 @@
     "771D434B63C940EFC1258ECE000B085A",
     "802E28B9FD5CE672C1258ECE000B080B",
     "8B0FD1C757F6F0E4C1258ED1000B13BC",
+    "9199F82C8BE8D05BC1258ED9000B0E9B",
     "AABCC9C236F51DDFC1258ECE000B0975",
     "B2F9104DDC1AB354C1258ECA000B1C3E",
     "B6179B5D5119335CC1258EC9000B45D3",
@@ -238,5 +274,37 @@
   "errores": [
     "El total general no coincide con la union de IDs"
   ],
-  "cursos": []
+  "cursos": [
+    {
+      "id": "03EF6E95A8300999C1258ED9000B0E8C",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/03EF6E95A8300999C1258ED9000B0E8C",
+      "expediente": "2026/1433",
+      "codigo": "EELES0109",
+      "curso": "MONTAJE Y MANTENIMIENTO DE INSTALACIONES DE MEGAFONÍA, SONORIZACIÓN DE LOCALES Y CIRCUITO CERRADO DE TELEVISIÓN",
+      "centro": "CENTRO INTEGRADO DE FORMACIÓN PROFESIONAL DE AVILÉS",
+      "localidad": "AVILÉS",
+      "direccion": "CALLE MARQUÉS, S/N AVILÉS (AVILES) 33402 ASTURIAS (ESPAÑA)",
+      "telefono": "985545322",
+      "familia": "ELECTRICIDAD Y ELECTRÓNICA",
+      "colectivo": "DESEMPLEADOS EN GENERAL",
+      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
+      "plazas": "10",
+      "horas": "350",
+      "horario": "LUNES a VIERNES de 15:30 h. a 21:30 h. [&lt;br&gt;]",
+      "inicio": "18/01/2027",
+      "fin": "09/04/2027",
+      "apertura_preinscripcion": "25/12/2026",
+      "cierre_preinscripcion": "29/12/2026",
+      "preinscripcion_abierta": "Si",
+      "seleccion": "12/01/2027",
+      "hora_seleccion": "17:00",
+      "certificado": "SI",
+      "titulacion": "TITULACIÓN COMPLETA",
+      "practicas_empresa": "NO",
+      "teleformacion": "NO",
+      "requisitos": "Se debe cumplir alguno de los siguientes requisitos: | - Título de la ESO | - Certificado de profesionalidad de nivel 2. | - Certificado de profesionalidad de nivel 1 de la misma familia y área profesional. | - Cumplir el requisito académico de acceso a los ciclos formativos de grado medio o bien haber superado las correspondientes pruebas de acceso reguladas por las administraciones educativas.  | - Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | - Tener las competencias clave necesarias, de acuerdo con lo recogido en el anexo IV del real decreto 34/2008, para cursar con aprovechamiento la formación correspondiente al certificado de profesionalidad.",
+      "objetivos": "Montar y mantener instalaciones de megafonía, sonorización de locales y circuito cerrado de televisión, aplicando las técnicas y los procedimientos requeridos en cada caso, consiguiendo los criterios de calidad, en condiciones de seguridad y cumpliendo la normativa vigente. ",
+      "fecha_servidor": "26/12/2026"
+    }
+  ]
 }
