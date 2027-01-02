@@ -1,7 +1,7 @@
 """Download public SINTRAFOR records through the existing Worker."""
 import json, time, urllib.request, urllib.parse, datetime, pathlib, re
 BASE="https://sintrafor-bridge.lionwhitefire.workers.dev/"
-FAMILIES=["todas","mantenimiento","electricidad","mecanica","energia"]
+FAMILIES=["mantenimiento","electricidad","mecanica","energia","todas"]
 out=pathlib.Path("datos");out.mkdir(exist_ok=True)
 now=lambda:datetime.datetime.now(datetime.timezone.utc).isoformat()
 deadline=time.monotonic()+22*60
@@ -55,7 +55,108 @@ def family(key):
     if len(totals)!=1 or len(records)!=next(iter(totals),-1):
         errors.append({"error":"Total anunciado no coincide o no verificable","totales":sorted(totals),"recuperados":len(records)})
     return {"familia":key,"completa":not errors,"paginas":pages,"errores":errors,"ids_detectados":sorted(ids),"ids_pendientes":sorted(pending),"cursos":list(records.values())}
+
+# Read the public catalogue independently of detail pages. Failure is explicit.
+from html.parser import HTMLParser
+import unicodedata
+ORIGIN="https://sintrafor.asturias.es/sintrafor/maparecursos.nsf/SearchForm?OpenForm&Query=FIELD+form+contains+recurso&Start={}&Count=100&Area=FORMACION"
+class CatalogParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack=[]; self.rows=[]; self.text=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=="tr":
+            self.stack.append({"cells":[],"cell":None,"id":None,"state":"","anchor":False,"title":[]})
+        if not self.stack: return
+        r=self.stack[-1]
+        if tag=="td": r["cells"].append([]); r["cell"]=r["cells"][-1]
+        if tag=="a":
+            m=re.search(r"RecursosFormacion/([a-fA-F0-9]{32})",a.get("href",""),re.I)
+            if m: r["id"]=m.group(1).upper();r["anchor"]=True
+        if tag=="img":
+            t=a.get("title","")
+            if "Preinscripci" in t: r["state"]=t
+    def handle_data(self,data):
+        self.text.append(data)
+        if self.stack:
+            r=self.stack[-1]
+            if r["cell"] is not None: r["cell"].append(data)
+            if r["anchor"]: r["title"].append(data)
+    def handle_endtag(self,tag):
+        if not self.stack: return
+        r=self.stack[-1]
+        if tag=="a": r["anchor"]=False
+        if tag=="td": r["cell"]=None
+        if tag=="tr":
+            self.stack.pop()
+            if r["id"]:
+                c=[" ".join(" ".join(x).split()) for x in r["cells"]]
+                title=" ".join(" ".join(r["title"]).split())
+                if len(c)>=7 and title and c[0].isdigit():
+                    self.rows.append({"id":r["id"],"numero":int(c[0]),"curso":title,"titulacion":c[2],"colectivo":c[3],"concejo":c[4],"horas":c[5],"inicio":c[6],"estado_listado":r["state"] or "Sin estado publicado"})
+def parse_catalog(body):
+    p=CatalogParser();p.feed(body)
+    t=" ".join(" ".join(p.text).split())
+    m=re.search(r"Hay\s+(\d+)\s+cursos?\s+que satisfacen su criterio de b.squeda:\s*del\s+(\d+)\s+al\s+(\d+)",t,re.I)
+    if not m: raise ValueError("Sin contador verificable del listado")
+    total,first,last=map(int,m.groups())
+    rows=p.rows
+    if len(rows)!=last-first+1 or [r["numero"] for r in rows]!=list(range(first,last+1)) or len({r["id"] for r in rows})!=len(rows):
+        raise ValueError("Contador, numeracion o unicidad no coincide con filas")
+    return total,first,last,rows
+def direct_catalog():
+    records=[]; start=1; total=None; pages=[]
+    try:
+        while start is not None and len(pages)<20:
+            url=ORIGIN.format(start)
+            with urllib.request.urlopen(urllib.request.Request(url,headers={"Accept":"text/html","User-Agent":"SINTRAFOR-course-monitor/1.0"}),timeout=15) as r:
+                body=r.read(4000000).decode(r.headers.get_content_charset() or "utf-8",errors="replace")
+            n,first,last,rows=parse_catalog(body)
+            if first!=start or (total is not None and total!=n): raise ValueError("Paginacion o total cambiante")
+            total=n
+            pages.append({"inicio":first,"fin":last,"total":n,"url":url})
+            records.extend(rows)
+            start=last+1 if last<n else None
+        complete=total is not None and len(records)==total and len({r["id"] for r in records})==total
+        return {"fuente":"SINTRAFOR listado directo","consulta_utc":now(),"completa":complete,"total_anunciado":total,"paginas":pages,"filas":records}
+    except Exception as e:
+        return {"fuente":"SINTRAFOR listado directo","consulta_utc":now(),"completa":False,"total_anunciado":total,"paginas":pages,"filas":records,"error":str(e)}
+def norm(value):
+    return " ".join(re.sub(r"[^a-z0-9 ]"," ",unicodedata.normalize("NFKD",str(value)).encode("ascii","ignore").decode().lower()).split())
+def fingerprint(row):
+    # Provisional identity only: if fields are missing or ambiguous never merge.
+    fields=(norm(row.get("curso","")),norm(row.get("concejo","")),str(row.get("inicio","")),re.sub(r"\D","",str(row.get("horas",""))))
+    return "|".join(fields) if all(fields) else ""
+def read_json(path,default):
+    try: return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError: return default
+
 started=now(); results=[]; records={}; errors=[]
+catalog=direct_catalog()
+save("listado-ultima-consulta.json",catalog)
+if catalog["completa"]:
+    previous=read_json(out/"listado-ultimo-completo.json",{})
+    old_rows={}; new_rows={}
+    for row in previous.get("filas",[]):
+        k=fingerprint(row)
+        if k: old_rows.setdefault(k,[]).append(row)
+    for row in catalog["filas"]:
+        k=fingerprint(row)
+        if k: new_rows.setdefault(k,[]).append(row)
+    catalog["cambios"]=[]
+    for k,rows in new_rows.items():
+        prev=old_rows.get(k,[])
+        if len(rows)==len(prev)==1:
+            if rows[0]["estado_listado"]!=prev[0]["estado_listado"]:
+                catalog["cambios"].append({"tipo":"estado","antes":prev[0],"despues":rows[0]})
+        elif not prev:
+            catalog["cambios"].append({"tipo":"nueva_huella_o_reprogramacion","fila":rows[0]})
+    for k,rows in old_rows.items():
+        if k not in new_rows: catalog["cambios"].append({"tipo":"ya_no_visible_o_reprogramacion","filas":rows})
+    save("listado-ultima-consulta.json",catalog)
+    save("listado-ultimo-completo.json",catalog)
+
 for key in FAMILIES:
     try:
         f=family(key)
@@ -78,7 +179,23 @@ else:
 for i in {i for f in results for i in f.get("ids_pendientes",[])}:
     queue.setdefault(i,{"primera_deteccion":started[:10],"intentos":0})
 for i in records: queue.pop(i,None)
-pending=sorted(queue,key=lambda i:(queue[i].get("ultimo_intento",""),i))
+if catalog["completa"]:
+    # Select relevant titles only for expensive detailed lookups; all titles remain saved.
+    for row in catalog["filas"]:
+        i=row["id"]
+        if i not in records and re.search(r"mantenimiento|mecan|automat|neum[aá]tic|hidr[aá]ulic|e[oó]lic|soldad|tuber|refriger|robot|ciberseguridad|variador|instrument",row["curso"],re.I):
+            queue.setdefault(i,{"primera_deteccion":started[:10],"intentos":0,"titulo_listado":row["curso"]})
+# A historical identifier is not necessarily a course missing now.
+# Keep historical entries but do not spend the daily budget on them if a
+# current verified full catalogue supplies a different set of IDs.
+current_ids={x["id"] for x in catalog["filas"]} if catalog["completa"] else set()
+observed_ids={i for f in results for i in f.get("ids_detectados",[])}
+pending=sorted(queue,key=lambda i:(i not in current_ids,i not in observed_ids,queue[i].get("ultimo_intento",""),i))
+if catalog["completa"]:
+    pending=[i for i in pending if i in current_ids]
+else:
+    # First prioritize IDs observed this run, then a small rotating historical sample.
+    pending=[i for i in pending if i in observed_ids]+[i for i in pending if i not in observed_ids][:5]
 reintentos=[]
 for ident in pending:
     if time.monotonic()+65>deadline:
@@ -102,7 +219,18 @@ complete=all(f["completa"] for f in results)
 allfam=next((x for x in results if x["familia"]=="todas"),{})
 expected=allfam.get("paginas",[{}])[0].get("total") if allfam.get("paginas") else None
 if expected!=len(records): complete=False;errors.append("El total general no coincide con la union de IDs")
-snapshot={"fuente":"SINTRAFOR via Cloudflare Worker","inicio_consulta_utc":started,"fin_consulta_utc":now(),"completa":complete,"total_unicos":len(records),"familias":results,"reintentos_individuales":reintentos,"ids_pendientes":sorted(set(pending)-set(records)),"errores":errors,"cursos":sorted(records.values(),key=lambda x:x["id"])}
+# Do not count details retrieved today with a stale server date as current.
+from zoneinfo import ZoneInfo
+today=datetime.datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d/%m/%Y")
+fresh_records={i:r for i,r in records.items() if r.get("fecha_servidor")==today}
+if catalog["completa"]:
+    complete=current_ids.issubset(fresh_records)
+else:
+    complete=complete and len(fresh_records)==len(records)
+if not complete: errors.append("Cobertura de fichas actuales no confirmada")
+current_missing=sorted(current_ids-set(fresh_records)) if catalog["completa"] else None
+
+snapshot={"fuente":"SINTRAFOR via Cloudflare Worker","inicio_consulta_utc":started,"fin_consulta_utc":now(),"completa":complete,"total_unicos":len(records),"familias":results,"reintentos_individuales":reintentos,"ids_pendientes":sorted(queue),"ids_pendientes_actuales":current_missing,"ids_historicos_no_conciliados":sorted(set(queue)-current_ids) if catalog["completa"] else None,"listado_completo":catalog["completa"],"total_listado":len(catalog["filas"]),"fichas_fecha_servidor_actual":len(fresh_records),"listado":catalog,"errores":errors,"cursos":sorted(records.values(),key=lambda x:x["id"])}
 save("pendientes.json",queue)
 save("ultima-consulta.json",snapshot)
 # Preserve latest nonempty snapshot separately, never promote it as current on a failed run.
