@@ -1,9 +1,9 @@
 {
   "fuente": "SINTRAFOR via Cloudflare Worker",
-  "inicio_consulta_utc": "2027-01-01T07:29:37.114399+00:00",
-  "fin_consulta_utc": "2027-01-01T07:48:02.639093+00:00",
+  "inicio_consulta_utc": "2027-01-02T07:12:58.070932+00:00",
+  "fin_consulta_utc": "2027-01-02T07:31:45.309118+00:00",
   "completa": false,
-  "total_unicos": 8,
+  "total_unicos": 6,
   "familias": [
     {
       "familia": "todas",
@@ -40,15 +40,15 @@
           "error": "Fichas incompletas",
           "detalle": [
             {
-              "id": "D7D1CB78F9515E50C1258EDF000B168B",
+              "id": "5932ACAA5EB44E0BC1258EDE000B12CE",
               "error": "Error: SINTRAFOR devuelve HTTP 522"
             },
             {
-              "id": "C3F15589609962DBC1258EDF000B167C",
+              "id": "A5BB004B66A34DB3C1258EDE000B12B9",
               "error": "Error: SINTRAFOR devuelve HTTP 522"
             },
             {
-              "id": "7AE42BFE15A248FCC1258EDF000B180D",
+              "id": "3382F97191FDC731C1258EDE000B1455",
               "error": "Error: SINTRAFOR devuelve HTTP 522"
             }
           ]
@@ -66,33 +66,59 @@
         }
       ],
       "ids_detectados": [
-        "7AE42BFE15A248FCC1258EDF000B180D",
-        "C3F15589609962DBC1258EDF000B167C",
-        "D7D1CB78F9515E50C1258EDF000B168B"
+        "3382F97191FDC731C1258EDE000B1455",
+        "5932ACAA5EB44E0BC1258EDE000B12CE",
+        "A5BB004B66A34DB3C1258EDE000B12B9"
       ],
       "ids_pendientes": [
-        "7AE42BFE15A248FCC1258EDF000B180D",
-        "C3F15589609962DBC1258EDF000B167C",
-        "D7D1CB78F9515E50C1258EDF000B168B"
+        "3382F97191FDC731C1258EDE000B1455",
+        "5932ACAA5EB44E0BC1258EDE000B12CE",
+        "A5BB004B66A34DB3C1258EDE000B12B9"
       ]
     },
     {
       "familia": "electricidad",
       "completa": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "inicio": 1,
+          "total": 3,
+          "ids": 3,
+          "fichas": 1
+        }
+      ],
       "errores": [
         {
           "pagina": 1,
-          "error": "HTTP Error 502: Bad Gateway"
+          "error": "Fichas incompletas",
+          "detalle": [
+            {
+              "id": "0B30D2E78654BCFCC1258EDE000B1340",
+              "error": "Error: SINTRAFOR devuelve HTTP 404"
+            },
+            {
+              "id": "8FA35BFC6663F86AC1258EDE000B1351",
+              "error": "Error: SINTRAFOR devuelve HTTP 522"
+            }
+          ]
         },
         {
           "error": "Total anunciado no coincide o no verificable",
-          "totales": [],
-          "recuperados": 0
+          "totales": [
+            3
+          ],
+          "recuperados": 1
         }
       ],
-      "ids_detectados": [],
-      "ids_pendientes": []
+      "ids_detectados": [
+        "0B30D2E78654BCFCC1258EDE000B1340",
+        "10C497304D7B6304C1258EDE000B120B",
+        "8FA35BFC6663F86AC1258EDE000B1351"
+      ],
+      "ids_pendientes": [
+        "0B30D2E78654BCFCC1258EDE000B1340",
+        "8FA35BFC6663F86AC1258EDE000B1351"
+      ]
     },
     {
       "familia": "mecanica",
@@ -102,7 +128,7 @@
           "inicio": 1,
           "total": 7,
           "ids": 7,
-          "fichas": 3
+          "fichas": 4
         }
       ],
       "errores": [
@@ -111,19 +137,15 @@
           "error": "Fichas incompletas",
           "detalle": [
             {
-              "id": "02BCBD40B161DC1BC1258EDF000B171C",
+              "id": "B09D1DCCCF455C10C1258EDE000B12DF",
+              "error": "Error: SINTRAFOR devuelve HTTP 404"
+            },
+            {
+              "id": "ECA84FE27DB45603C1258EDE000B1363",
               "error": "Error: SINTRAFOR devuelve HTTP 522"
             },
             {
-              "id": "45ED96CA05BA9F0EC1258EDF000B185F",
-              "error": "Error: SINTRAFOR devuelve HTTP 522"
-            },
-            {
-              "id": "710928F56A4AA080C1258EDF000B1872",
-              "error": "Error: SINTRAFOR devuelve HTTP 522"
-            },
-            {
-              "id": "378798BEF5DFB8E1C1258EDF000B1882",
+              "id": "2D11DA40B851EB26C1258EDE000B14B0",
               "error": "Error: SINTRAFOR devuelve HTTP 522"
             }
           ]
@@ -133,23 +155,22 @@
           "totales": [
             7
           ],
-          "recuperados": 3
+          "recuperados": 4
         }
       ],
       "ids_detectados": [
-        "02BCBD40B161DC1BC1258EDF000B171C",
-        "378798BEF5DFB8E1C1258EDF000B1882",
-        "45ED96CA05BA9F0EC1258EDF000B185F",
-        "65E6380DF8135BB2C1258EDF000B15E9",
-        "6A9EF4B61B449AD9C1258EDF000B15FC",
-        "710928F56A4AA080C1258EDF000B1872",
-        "813E26C1D79297BDC1258EDF000B169B"
+        "2D11DA40B851EB26C1258EDE000B14B0",
+        "82A23C27A1324DAAC1258EDE000B14C1",
+        "A504FCE4B8ADAF49C1258EDE000B121F",
+        "B09D1DCCCF455C10C1258EDE000B12DF",
+        "BCC6624F9DA978DDC1258EDE000B14D2",
+        "ECA84FE27DB45603C1258EDE000B1363",
+        "FF74AFD51CB08B7BC1258EDE000B122F"
       ],
       "ids_pendientes": [
-        "02BCBD40B161DC1BC1258EDF000B171C",
-        "378798BEF5DFB8E1C1258EDF000B1882",
-        "45ED96CA05BA9F0EC1258EDF000B185F",
-        "710928F56A4AA080C1258EDF000B1872"
+        "2D11DA40B851EB26C1258EDE000B14B0",
+        "B09D1DCCCF455C10C1258EDE000B12DF",
+        "ECA84FE27DB45603C1258EDE000B1363"
       ]
     },
     {
@@ -169,7 +190,7 @@
           "error": "Fichas incompletas",
           "detalle": [
             {
-              "id": "62F69EBFEBB6EC1EC1258EDF000B16AE",
+              "id": "5390BBA4421FB58AC1258EE0000B1D61",
               "error": "Error: SINTRAFOR devuelve HTTP 522"
             }
           ]
@@ -187,29 +208,33 @@
         }
       ],
       "ids_detectados": [
-        "62F69EBFEBB6EC1EC1258EDF000B16AE"
+        "5390BBA4421FB58AC1258EE0000B1D61"
       ],
       "ids_pendientes": [
-        "62F69EBFEBB6EC1EC1258EDF000B16AE"
+        "5390BBA4421FB58AC1258EE0000B1D61"
       ]
     }
   ],
   "reintentos_individuales": [
     {
-      "id": "02BCBD40B161DC1BC1258EDF000B171C",
+      "id": "0B30D2E78654BCFCC1258EDE000B1340",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "5390BBA4421FB58AC1258EE0000B1D61",
       "recuperado": true
     },
     {
-      "id": "378798BEF5DFB8E1C1258EDF000B1882",
-      "recuperado": true
+      "id": "A5BB004B66A34DB3C1258EDE000B12B9",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "id": "B09D1DCCCF455C10C1258EDE000B12DF",
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "id": "45ED96CA05BA9F0EC1258EDF000B185F",
       "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "id": "62F69EBFEBB6EC1EC1258EDF000B16AE",
-      "recuperado": true
     },
     {
       "id": "710928F56A4AA080C1258EDF000B1872",
@@ -218,14 +243,6 @@
     {
       "id": "7AE42BFE15A248FCC1258EDF000B180D",
       "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "id": "C3F15589609962DBC1258EDF000B167C",
-      "recuperado": true
-    },
-    {
-      "id": "D7D1CB78F9515E50C1258EDF000B168B",
-      "recuperado": true
     },
     {
       "id": "2D11DA40B851EB26C1258EDE000B14B0",
@@ -365,6 +382,7 @@
     }
   ],
   "ids_pendientes": [
+    "0B30D2E78654BCFCC1258EDE000B1340",
     "0BE3C69846811F90C1258EC9000B4211",
     "18150975F031C9BAC1258ED0000B285E",
     "1A17FAC28C9EDA12C1258ED1000B13CA",
@@ -390,7 +408,9 @@
     "8B0FD1C757F6F0E4C1258ED1000B13BC",
     "8FA35BFC6663F86AC1258EDE000B1351",
     "9199F82C8BE8D05BC1258ED9000B0E9B",
+    "A5BB004B66A34DB3C1258EDE000B12B9",
     "AABCC9C236F51DDFC1258ECE000B0975",
+    "B09D1DCCCF455C10C1258EDE000B12DF",
     "B2F9104DDC1AB354C1258ECA000B1C3E",
     "B6179B5D5119335CC1258EC9000B45D3",
     "C5FD4614C4FB3CB0C1258EC9000B429A",
@@ -408,70 +428,39 @@
   ],
   "cursos": [
     {
-      "id": "02BCBD40B161DC1BC1258EDF000B171C",
-      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/02BCBD40B161DC1BC1258EDF000B171C",
-      "expediente": "2026/1435",
-      "codigo": "EFMEC0108",
-      "curso": "FABRICACION Y MONTAJE DE INSTALACIONES DE TUBERIA INDUSTRIAL",
-      "centro": "CENTRO INTEGRADO DE FORMACIÓN PROFESIONAL DE AVILÉS",
-      "localidad": "AVILÉS",
-      "direccion": "CALLE MARQUÉS, S/N AVILÉS (AVILES) 33402 ASTURIAS (ESPAÑA)",
-      "telefono": "985545322",
-      "familia": "FABRICACIÓN MECÁNICA",
+      "id": "10C497304D7B6304C1258EDE000B120B",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/10C497304D7B6304C1258EDE000B120B",
+      "expediente": "2026/1376",
+      "codigo": "EELEM0411",
+      "curso": "MANTENIMIENTO DE ELECTRODOMÉSTICOS.",
+      "centro": "CENTRO DE REFERENCIA NACIONAL DE FORMACIÓN PROFESIONAL IEX LANGREO",
+      "localidad": "LANGREO",
+      "direccion": "CALLE C/ HORNOS ALTOS S/N - POLIGONO VALNALÓN, S/N LANGREO (LANGREO) 33930 ASTURIAS (ESPAÑA)",
+      "telefono": "985674114",
+      "familia": "ELECTRICIDAD Y ELECTRÓNICA",
       "colectivo": "DESEMPLEADOS EN GENERAL",
       "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
-      "plazas": "10",
-      "horas": "530",
+      "plazas": "12",
+      "horas": "500",
       "horario": "LUNES a VIERNES de 15:30 h. a 21:30 h. [&lt;br&gt;]",
-      "inicio": "19/02/2027",
-      "fin": "25/06/2027",
-      "apertura_preinscripcion": "30/12/2026",
-      "cierre_preinscripcion": "03/01/2027",
+      "inicio": "04/02/2027",
+      "fin": "15/06/2027",
+      "apertura_preinscripcion": "28/12/2026",
+      "cierre_preinscripcion": "01/01/2027",
       "preinscripcion_abierta": "Si",
-      "seleccion": "01/02/2027",
-      "hora_seleccion": "16:00",
+      "seleccion": "28/01/2027",
+      "hora_seleccion": "10:00",
       "certificado": "SI",
       "titulacion": "TITULACIÓN COMPLETA",
       "practicas_empresa": "NO",
       "teleformacion": "NO",
-      "requisitos": "- Título de la ESO | - Certificado de profesionalidad de nivel 2 | - Certificado de profesionalidad de nivel 1 de la misma familia y área profesional. | - Cumplir el requisito académico de acceso a los ciclos formativos de grado medio o bien haber superado las correspondientes pruebas de acceso reguladas por las administraciones educativas. | - Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | - Tener las competencias clave necesarias, de acuerdo con lo recogido en el anexo IV del real decreto 34/2008, para cursar con aprovechamiento la formación correspondiente al certificado de profesionalidad. ",
-      "objetivos": "Realizar operaciones de elaboración, ensamble y montaje de tuberías, accesorios y elementos incorporados, así como operaciones básicas de unión, siguiendo los procedimientos establecidos, interpretando planos y documentación técnica, atendiendo y respetando en todo momento las normas de calidad, medio ambiente y prevención de riesgos laborales.",
-      "fecha_servidor": "01/01/2027"
+      "requisitos": " \tDeberán cumplir alguno de los requisitos siguientes: | a)Estar en posesión del Título de Graduado en Educación Secundaria Obligatoria. | b)Estar en posesión de un certificado de profesionalidad del mismo módulo o módulos formativos y/o del certificado de profesionalidad al que desea acceder. | c)Estar en posesión de un certificado de profesionalidad de nivel 1 de la misma familia y área profesional. | d)Cumplir el requisito académico de acceso a los ciclos formativos de grado medio, o bien haber superado las correspondientes pruebas de acceso reguladas por las administraciones educativas. | e)Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | f)Tener las competencias clave necesarias, de acuerdo con lo recogido en el Anexo IV de Real Decreto 34/2008, para cursar con aprovechamiento la formación correspondiente al certificado de profesionalidad. | PARA MAS INFORMACIÓN LLAMAR AL 985674114.",
+      "objetivos": "Mantener electrodomésticos de gama blanca e industrial, excepto los circuitos, dispositivos y elementos destinados tanto a la conducción como al almacenaje de gases combustibles o refrigerantes, así como pequeños aparatos electrodomésticos (PAE) y herramientas eléctricas, consiguiendo los criterios de calidad, cumpliendo los planes de prevención de riesgos laborales y medioambientales y la normativa de aplicación vigente.",
+      "fecha_servidor": "31/12/2026"
     },
     {
-      "id": "378798BEF5DFB8E1C1258EDF000B1882",
-      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/378798BEF5DFB8E1C1258EDF000B1882",
-      "expediente": "2026/1585",
-      "codigo": "EFMEM0011",
-      "curso": "IMPRESIÓN 3D INDUSTRIAL. NIVEL I",
-      "centro": "CENTRO DE FORMACIÓN OCUPACIONAL DE GIJÓN",
-      "localidad": "GIJÓN",
-      "direccion": "CALLE ASERRADORES / POBLADO DE ROCES, S/N GIJÓN (GIJON) 33211 ASTURIAS (ESPAÑA)",
-      "telefono": "985163282",
-      "familia": "FABRICACIÓN MECÁNICA",
-      "colectivo": "INDISTINTO",
-      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
-      "plazas": "12",
-      "horas": "40",
-      "horario": "LUNES a VIERNES de 08:30 h. a 14:30 h. [&lt;br&gt;]",
-      "inicio": "12/05/2027",
-      "fin": "21/05/2027",
-      "apertura_preinscripcion": "",
-      "cierre_preinscripcion": "",
-      "preinscripcion_abierta": "No",
-      "seleccion": "",
-      "hora_seleccion": "",
-      "certificado": "NO",
-      "titulacion": "TITULACIÓN COMPLETA",
-      "practicas_empresa": "NO",
-      "teleformacion": "NO",
-      "requisitos": "Cumplir como mínimo alguno de los siguientes requisitos: | Certificado de profesionalidad de nivel 1 | Título Profesional Básico (FP Básica) | Título de Graduado en Educación Secundaria Obligatoria (ESO) o equivalente | Título de Técnico (FP Grado medio) o equivalente | Certificado de profesionalidad de nivel 2 | Haber superado la prueba de acceso a Ciclos Formativos de Grado Medio | Haber superado cualquier prueba oficial de acceso a la universidad | No se requiere experiencia profesional",
-      "objetivos": "Manejar la impresión 3D para la digitalización de sectores relevantes del textil empresarial a nivel nacional.",
-      "fecha_servidor": "01/01/2027"
-    },
-    {
-      "id": "62F69EBFEBB6EC1EC1258EDF000B16AE",
-      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/62F69EBFEBB6EC1EC1258EDF000B16AE",
+      "id": "5390BBA4421FB58AC1258EE0000B1D61",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/5390BBA4421FB58AC1258EE0000B1D61",
       "expediente": "2026/CIFP/003",
       "codigo": "EENA_C_005_5B",
       "curso": "GESTIÓN DEL MONTAJE Y MANTENIMIENTO DE PARQUES EÓLICOS",
@@ -489,7 +478,7 @@
       "fin": "04/05/2027",
       "apertura_preinscripcion": "28/12/2026",
       "cierre_preinscripcion": "01/01/2027",
-      "preinscripcion_abierta": "Si",
+      "preinscripcion_abierta": "No",
       "seleccion": "26/01/2027",
       "hora_seleccion": "10:00",
       "certificado": "SI",
@@ -498,11 +487,42 @@
       "teleformacion": "NO",
       "requisitos": "No se exigen requisitos académicos o profesionales de acceso para este certificado.Corresponde a la Administración responsable la comprobación de que las personas candidatas poseen las habilidades comunicativas en el idioma de la formacion para cursar con aprovechamiento la formación.",
       "objetivos": "Coordinar el montaje, puesta en servicio y gestión de la operación y mantenimiento de instalaciones eólicas con criterios de calidad, seguridad y normativa",
-      "fecha_servidor": "01/01/2027"
+      "fecha_servidor": "02/01/2027"
     },
     {
-      "id": "65E6380DF8135BB2C1258EDF000B15E9",
-      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/65E6380DF8135BB2C1258EDF000B15E9",
+      "id": "82A23C27A1324DAAC1258EDE000B14C1",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/82A23C27A1324DAAC1258EDE000B14C1",
+      "expediente": "2026/1584",
+      "codigo": "EFMEM0007",
+      "curso": "DISEÑO MECÁNICO. NIVEL II",
+      "centro": "CENTRO DE FORMACIÓN OCUPACIONAL DE GIJÓN",
+      "localidad": "GIJÓN",
+      "direccion": "CALLE ASERRADORES / POBLADO DE ROCES, S/N GIJÓN (GIJON) 33211 ASTURIAS (ESPAÑA)",
+      "telefono": "985163282",
+      "familia": "FABRICACIÓN MECÁNICA",
+      "colectivo": "PREFERENTEMENTE DESEMPLEADOS",
+      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
+      "plazas": "12",
+      "horas": "30",
+      "horario": "LUNES a VIERNES de 08:30 h. a 14:30 h. [&lt;br&gt;]",
+      "inicio": "28/04/2027",
+      "fin": "05/05/2027",
+      "apertura_preinscripcion": "",
+      "cierre_preinscripcion": "",
+      "preinscripcion_abierta": "No",
+      "seleccion": "",
+      "hora_seleccion": "",
+      "certificado": "NO",
+      "titulacion": "TITULACIÓN COMPLETA",
+      "practicas_empresa": "NO",
+      "teleformacion": "NO",
+      "requisitos": "Cumplir como mínimo alguno de los siguientes requisitos: | Certificado de profesionalidad de nivel 1 | Título Profesional Básico (FP Básica) | Título de Graduado en Educación Secundaria Obligatoria (ESO) o equivalente | Título de Técnico (FP Grado medio) o equivalente | Certificado de profesionalidad de nivel 2 | Haber superado la prueba de acceso a Ciclos Formativos de Grado Medio | Haber superado cualquier prueba oficial de acceso a la universidad | No se requiere experiencia profesional",
+      "objetivos": "Representar y diseñar piezas y elementos mecánicos mediante un programa asistido por ordenador 3D.",
+      "fecha_servidor": "31/12/2026"
+    },
+    {
+      "id": "A504FCE4B8ADAF49C1258EDE000B121F",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/A504FCE4B8ADAF49C1258EDE000B121F",
       "expediente": "2026/1389",
       "codigo": "EFMEC0119_2",
       "curso": "SOLDADURA POR ARCO BAJO GAS PROTECTOR CON ELECTRODO CONSUMIBLE, SOLDEO MIG/MAG",
@@ -529,11 +549,42 @@
       "teleformacion": "NO",
       "requisitos": "Se debe cumplir alguno de los siguientes requisitos: | - Título de la ESO | - Certificado profesional de nivel 2 | - Certificado profesional de nivel 1 de la misma familia y área profesional | - Tener el acceso a los ciclos formativos de grado medio o bien haber superado las correspondientes pruebas de acceso. | - Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | - Tener las competencias básicas necesarias para cursar con aprovechamiento la formación correspondiente al certificado profesional | - No se podrá formalizar la matrícula si el alumno ha causado baja en otro curso y no ha transcurrido al menos un mes entre dicha baja y la fecha de inicio del presente certificado profesional de Soldadura por arco bajo gas protector con electrodo consumible, soldeo MIG-MAG.",
       "objetivos": "ESTE CERTIFICADO TIENE FORMACIÓN EN EMPRESA. | Realizar las operaciones de soldeo por arco bajo gas protector con electrodo consumible, soldeo «MIG/MAG», de acuerdo con | la información aportada por los planos, especificaciones técnicas, especificaciones de los procedimientos de soldeo e instrucciones de trabajo, cumpliendo | los estándares de calidad y la normativa aplicable sobre prevención de riesgos laborales y de protección del medioambiente.\t ",
-      "fecha_servidor": "01/01/2027"
+      "fecha_servidor": "31/12/2026"
     },
     {
-      "id": "6A9EF4B61B449AD9C1258EDF000B15FC",
-      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/6A9EF4B61B449AD9C1258EDF000B15FC",
+      "id": "BCC6624F9DA978DDC1258EDE000B14D2",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/BCC6624F9DA978DDC1258EDE000B14D2",
+      "expediente": "2026/1585",
+      "codigo": "EFMEM0011",
+      "curso": "IMPRESIÓN 3D INDUSTRIAL. NIVEL I",
+      "centro": "CENTRO DE FORMACIÓN OCUPACIONAL DE GIJÓN",
+      "localidad": "GIJÓN",
+      "direccion": "CALLE ASERRADORES / POBLADO DE ROCES, S/N GIJÓN (GIJON) 33211 ASTURIAS (ESPAÑA)",
+      "telefono": "985163282",
+      "familia": "FABRICACIÓN MECÁNICA",
+      "colectivo": "INDISTINTO",
+      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
+      "plazas": "12",
+      "horas": "40",
+      "horario": "LUNES a VIERNES de 08:30 h. a 14:30 h. [&lt;br&gt;]",
+      "inicio": "12/05/2027",
+      "fin": "21/05/2027",
+      "apertura_preinscripcion": "",
+      "cierre_preinscripcion": "",
+      "preinscripcion_abierta": "No",
+      "seleccion": "",
+      "hora_seleccion": "",
+      "certificado": "NO",
+      "titulacion": "TITULACIÓN COMPLETA",
+      "practicas_empresa": "NO",
+      "teleformacion": "NO",
+      "requisitos": "Cumplir como mínimo alguno de los siguientes requisitos: | Certificado de profesionalidad de nivel 1 | Título Profesional Básico (FP Básica) | Título de Graduado en Educación Secundaria Obligatoria (ESO) o equivalente | Título de Técnico (FP Grado medio) o equivalente | Certificado de profesionalidad de nivel 2 | Haber superado la prueba de acceso a Ciclos Formativos de Grado Medio | Haber superado cualquier prueba oficial de acceso a la universidad | No se requiere experiencia profesional",
+      "objetivos": "Manejar la impresión 3D para la digitalización de sectores relevantes del textil empresarial a nivel nacional.",
+      "fecha_servidor": "31/12/2026"
+    },
+    {
+      "id": "FF74AFD51CB08B7BC1258EDE000B122F",
+      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/FF74AFD51CB08B7BC1258EDE000B122F",
       "expediente": "2026/1390",
       "codigo": "EFMEC0108",
       "curso": "FABRICACION Y MONTAJE DE INSTALACIONES DE TUBERIA INDUSTRIAL",
@@ -560,100 +611,7 @@
       "teleformacion": "NO",
       "requisitos": "- Título de la ESO | - Certificado profesional de nivel 2 | - Certificado profesional de nivel 1 de la misma familia y área profesional | - Tener el acceso a los ciclos formativos de grado medio o bien haber superado las correspondientes pruebas de acceso. | - Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | - Tener las competencias básicas necesarias para cursar con aprovechamiento la formación correspondiente al certificado profesional | - No se podrá formalizar la matrícula si el alumno ha causado baja en otro curso y no ha transcurrido al menos un mes entre dicha baja y la fecha de inicio del presente certificado profesional de Fabricación y Montaje de Instalaciones de Tubería Industrial.",
       "objetivos": "ESTE CERTIFICADO TIENE FORMACIÓN EN EMPRESA | Objetivos del certificado profesional | - Realizar operaciones de elaboración, ensamble y montaje de tuberías, accesorios y elementos incorporados, así como | operaciones básicas de unión, siguiendo los procedimientos establecidos, interpretando planos y documentación técnica, atendiendo y respetando en todo | momento las normas de calidad, medio ambiente y prevención de riesgos laborales.",
-      "fecha_servidor": "01/01/2027"
-    },
-    {
-      "id": "813E26C1D79297BDC1258EDF000B169B",
-      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/813E26C1D79297BDC1258EDF000B169B",
-      "expediente": "2026/1483",
-      "codigo": "EFMEC0119_2",
-      "curso": "SOLDADURA POR ARCO BAJO GAS PROTECTOR CON ELECTRODO CONSUMIBLE, SOLDEO MIG/MAG",
-      "centro": "CENTRO INTEGRADO DE F.P. DE MANTENIMIENTO Y SERVICIOS A LA PRODUCCIÓN DE LANGREO",
-      "localidad": "LANGREO",
-      "direccion": "CALLE ALTOS HORNOS, S/N LANGREO (LANGREO) 33930 ASTURIAS (ESPAÑA)",
-      "telefono": "985678731",
-      "familia": "FABRICACIÓN MECÁNICA",
-      "colectivo": "DESEMPLEADOS EN GENERAL",
-      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
-      "plazas": "12",
-      "horas": "490",
-      "horario": "LUNES a VIERNES de 08:00 h. a 14:30 h. [&lt;br&gt;]",
-      "inicio": "19/01/2027",
-      "fin": "19/05/2027",
-      "apertura_preinscripcion": "28/12/2026",
-      "cierre_preinscripcion": "01/01/2027",
-      "preinscripcion_abierta": "Si",
-      "seleccion": "12/01/2027",
-      "hora_seleccion": "10:00",
-      "certificado": "SI",
-      "titulacion": "TITULACIÓN COMPLETA",
-      "practicas_empresa": "NO",
-      "teleformacion": "NO",
-      "requisitos": "Deberán cumplir alguno de los requisitos siguientes: | a) Estar en posesión del Título de Graduado en Educación Secundaria Obligatoria. | b) Estar en posesión de un certificado de profesionalidad del mismo nivel del módulo o módulos formativos y/o del certificado de profesionalidad al que desea acceder. | c) Estar en posesión de un certificado de profesionalidad de nivel 1 de la misma familia y área profesional. | d) Cumplir el requisito académico de acceso a los ciclos formativos de grado medio, o bien haber superado las correspondientes pruebas de acceso reguladas por las administraciones educativas. | e) Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | f) Tener las competencias clave necesarias, de acuerdo con lo recogido en el anexo IV del real decreto 34/2008, para cursar con aprovechamiento la formación correspondiente al certificado de profesionalidad. | EL MISMO DÍA DE LA SELECCIÓN SE REALIZARÁ UNA PRUEBA DE COMPETENCIAS CLAVE N2 (MATEMÁTICAS Y LENGUA) A AQUELLOS QUE NO CUMPLAN NINGUNO DE LOS REQUISITOS DE ACCESO, PARA MAS INFORMACIÓN LLAMAR AL 985674114.",
-      "objetivos": "Realizar soldaduras y proyecciones térmicas por oxigás, soldaduras con arco bajo gas protector con electrodo consumible (MIG/MAG) y proyecciones térmicas con arco, de acuerdo con las especificaciones de los procedimientos de soldeo (WPS), con criterios de calidad, seguridad y respeto al medio ambiente.",
-      "fecha_servidor": "01/01/2027"
-    },
-    {
-      "id": "C3F15589609962DBC1258EDF000B167C",
-      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/C3F15589609962DBC1258EDF000B167C",
-      "expediente": "2026/1459",
-      "codigo": "EIMAI0108",
-      "curso": "OPERACIONES DE FONTANERÍA Y CALEFACCIÓN-CLIMATIZACIÓN DOMÉSTICA",
-      "centro": "CENTRO INTEGRADO DE F.P. DE MANTENIMIENTO Y SERVICIOS A LA PRODUCCIÓN DE LANGREO",
-      "localidad": "LANGREO",
-      "direccion": "CALLE ALTOS HORNOS, S/N LANGREO (LANGREO) 33930 ASTURIAS (ESPAÑA)",
-      "telefono": "985678731",
-      "familia": "INSTALACIÓN Y MANTENIMIENTO",
-      "colectivo": "DESEMPLEADOS EN GENERAL",
-      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
-      "plazas": "12",
-      "horas": "480",
-      "horario": "LUNES a VIERNES de 08:30 h. a 14:30 h. [&lt;br&gt;]",
-      "inicio": "01/02/2027",
-      "fin": "09/06/2027",
-      "apertura_preinscripcion": "28/12/2026",
-      "cierre_preinscripcion": "01/01/2027",
-      "preinscripcion_abierta": "Si",
-      "seleccion": "25/01/2027",
-      "hora_seleccion": "10:00",
-      "certificado": "SI",
-      "titulacion": "TITULACIÓN COMPLETA",
-      "practicas_empresa": "NO",
-      "teleformacion": "NO",
-      "requisitos": "Para acceder a certificados de profesionalidad de nivel 1 de cualificación profesional no se | exigirá requisito académico ni profesional alguno.",
-      "objetivos": "Realizar la instalación de tuberías, preparando, cortando y uniendo tubos de diferentes tipos de materiales según el tipo de instalación, y montar y/o desmontar aparatos sanitarios, radiadores y aparatos de climatización de uso doméstico, con las condiciones adecuadas de calidad y seguridad, de acuerdo a las normas establecidas. | *EL MÓDULO DE PRÁCTICAS PROFESIONALES NO LABORALES EN EMPRESA TIENE UNA DURACIÓN DE 160 HORAS.",
-      "fecha_servidor": "01/01/2027"
-    },
-    {
-      "id": "D7D1CB78F9515E50C1258EDF000B168B",
-      "enlace": "https://sintrafor.asturias.es/sintrafor/MapaRecursos.nsf/RecursosFormacion/D7D1CB78F9515E50C1258EDF000B168B",
-      "expediente": "2026/1460",
-      "codigo": "EIMAI0110",
-      "curso": "INSTALACIÓN Y MANTENIMIENTO DE SISTEMAS DE AISLAMIENTO TÉRMICO, ACÚSTICO Y PROTECCIÓN PASIVA CONTRA EL FUEGO",
-      "centro": "CENTRO INTEGRADO DE F.P. DE MANTENIMIENTO Y SERVICIOS A LA PRODUCCIÓN DE LANGREO",
-      "localidad": "LANGREO",
-      "direccion": "CALLE ALTOS HORNOS, S/N LANGREO (LANGREO) 33930 ASTURIAS (ESPAÑA)",
-      "telefono": "985678731",
-      "familia": "INSTALACIÓN Y MANTENIMIENTO",
-      "colectivo": "DESEMPLEADOS EN GENERAL",
-      "colectivo_preferente": "PREFERENTEMENTE DESEMPLEADOS",
-      "plazas": "12",
-      "horas": "620",
-      "horario": "LUNES a VIERNES de 08:30 h. a 14:30 h. [&lt;br&gt;]",
-      "inicio": "28/01/2027",
-      "fin": "08/07/2027",
-      "apertura_preinscripcion": "28/12/2026",
-      "cierre_preinscripcion": "01/01/2027",
-      "preinscripcion_abierta": "Si",
-      "seleccion": "21/01/2027",
-      "hora_seleccion": "10:00",
-      "certificado": "SI",
-      "titulacion": "TITULACIÓN COMPLETA",
-      "practicas_empresa": "NO",
-      "teleformacion": "NO",
-      "requisitos": "Deberán cumplir alguno de los requisitos siguientes: | a) Estar en posesión del Título de Graduado en Educación Secundaria Obligatoria. | b) Estar en posesión de un certificado de profesionalidad del mismo nivel del módulo o módulos formativos y/o del certificado de profesionalidad al que desea acceder. | c) Estar en posesión de un certificado de profesionalidad de nivel 1 de la misma familia y área profesional. | d) Cumplir el requisito académico de acceso a los ciclos formativos de grado medio, o bien haber superado las correspondientes pruebas de acceso reguladas por las administraciones educativas. | e) Tener superada la prueba de acceso a la universidad para mayores de 25 años y/o de 45 años. | f) Tener las competencias clave necesarias, de acuerdo con lo recogido en el anexo IV del real decreto 34/2008, para cursar con aprovechamiento la formación correspondiente al certificado de profesionalidad. | EL MISMO DÍA DE LA SELECCIÓN SE REALIZARÁ UNA PRUEBA DE COMPETENCIAS CLAVE N2 (MATEMÁTICAS Y LENGUA) A AQUELLOS QUE NO CUMPLAN NINGUNO DE LOS REQUISITOS DE ACCESO, PARA MAS INFORMACIÓN LLAMAR AL 985674114.",
-      "objetivos": "Realizar operaciones de prefabricación en planta, instalación, mantenimiento y reparación de sistemas de aislamiento térmico, acústico y de protección pasiva contra el fuego, en equipos e instalaciones ubicados en industrias, navíos y edificios, de acuerdo con procedimientos, planes de montaje y mantenimiento establecidos, con lacalidad requerida, cumpliendo con la normativa y reglamentación vigente, así como con los planes de prevención de riesgos laborales y medioambientales\t ",
-      "fecha_servidor": "01/01/2027"
+      "fecha_servidor": "31/12/2026"
     }
   ]
 }
